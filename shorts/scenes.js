@@ -116,7 +116,7 @@ const SCENES = {
       })
       if (m === 'average') { const k = (lt - 1.9) / 0.6; avg.style.opacity = clamp(k * 3); avg.style.transform = `translate(-50%,-50%) scale(${spr(k)})` }
       if (m === 'hole') { hole.style.opacity = clamp((lt - 0.8) / 0.3); hole.style.transform = `scale(${1 + 0.08 * Math.sin(lt * 5)})`
-        acts.style.opacity = 1; qa(el, '.act').forEach((a, i) => pop(a, (lt - D * 0.45 - i * 0.35) / 0.5)) }
+        acts.style.opacity = c.acts === false ? 0 : 1; qa(el, '.act').forEach((a, i) => pop(a, (lt - D * 0.45 - i * 0.35) / 0.5)) }
     }
   },
   // le pack local : trois fiches visibles, la vôtre n'y est pas
@@ -171,6 +171,51 @@ const SCENES = {
       if (c.variant === 'contact') { const o = q(el, '.ctaold'), n = q(el, '.ctanew'); o.style.textDecorationColor = k > 0 ? C.red : 'transparent'; o.style.opacity = 1 - 0.6 * eo(k); o.style.maxHeight = 200 * (1 - eo((lt - D * 0.55) / 0.4)) + 'px'; n.style.opacity = clamp((lt - D * 0.6) / 0.3); n.style.transform = `scale(${0.8 + 0.2 * spr((lt - D * 0.6) / 0.5)})` }
       if (c.variant === 'compare') qa(el, 'tr.fake').forEach((r, i) => { const kk = (lt - D * 0.35 - i * 0.3) / 0.4; r.style.background = `rgba(239,68,68,${0.35 * clamp(kk * 3)})`; r.style.opacity = 1 - eo((kk - 1) / 1); r.style.transform = `translateX(${eo((kk - 1) / 1) * 300}px)` })
       if (c.variant === 'neutral') { const m = q(el, '.mean'); m.style.opacity = 1 - eo(k); m.style.transform = `translateY(${eo(k) * 40}px)`; m.style.textDecorationColor = k > -0.3 ? C.red : 'transparent'; q(el, '.neutral').style.opacity = 0.3 + 0.7 * eo(k) }
+    }
+  },
+  // une liste d'étapes numérotées ; c.active (index) est allumée, les précédentes cochées
+  'steps': {
+    html: (c) => `<div class="steps">${c.items.map((t, i) => `<div class="stp${i === c.active ? ' on' : ''}${c.active != null && i < c.active ? ' done' : ''}"><b>${i < (c.active ?? -1) ? '✓' : i + 1}</b><span>${t}</span></div>`).join('')}</div>${c.sticker ? sticker(c.sticker, c.color || C.brand, -5, 50, 20, 56) : ''}`,
+    anim(el, lt) {
+      qa(el, '.stp').forEach((r, i) => { const k = (lt - 0.15 - i * 0.18) / 0.4; r.style.opacity = clamp(k * 2) * (r.classList.contains('on') || !el.querySelector('.stp.on') ? 1 : 0.55); r.style.transform = `translateX(${(1 - spr(k)) * -500}px)${r.classList.contains('on') ? ` scale(${1 + 0.03 * Math.sin(lt * 5)})` : ''}` })
+      pop(q(el, '.stk'), (lt - 0.6) / 0.6)
+    }
+  },
+  // un grand chiffre ou mot, avec une ligne d'explication ; c.cross barre le chiffre en fin de phrase
+  'big': {
+    html: (c) => `<div class="bigv" style="color:${c.color || C.indigoL}">${c.value}<div class="bigx"></div></div><div class="bigc">${c.caption || ''}</div>${c.sticker ? sticker(c.sticker, c.stickerColor || C.brand, -5, 60, 40, 60) : ''}`,
+    anim(el, lt, D, c) {
+      pop(q(el, '.bigv'), lt / 0.7, 0.3)
+      const cap = q(el, '.bigc'); cap.style.opacity = clamp((lt - 0.6) / 0.4); cap.style.transform = `translateY(${(1 - eo((lt - 0.6) / 0.5)) * 40}px)`
+      q(el, '.bigx').style.width = c.cross ? 70 * eo((lt - D * 0.55) / 0.4) + '%' : '0'
+      pop(q(el, '.stk'), (lt - 0.9) / 0.6)
+    }
+  },
+  // un message au client, tapé sur téléphone ; c.link ajoute une bulle-lien
+  'sms': {
+    html: (c) => phone(`<div class="smsh"><div class="av">${(c.to || 'M')[0]}</div><b>${c.to || 'Mme Martin'}</b></div><div class="smsl"><div class="bin">${c.incoming || 'Merci encore pour hier, tout fonctionne !'}</div>
+      <div class="bout"><span class="done"></span><span class="cur">|</span></div>${c.link ? `<div class="blink">⭐ ${c.link}</div>` : ''}</div>`, 250, 70, 580, 880) + (c.sticker ? sticker(c.sticker, c.stickerColor || C.brand, -4, 40, 20, 54) : ''),
+    anim(el, lt, D, c) {
+      q(el, '.phone').style.transform = `translateY(${(1 - spr(lt / 0.6)) * 500}px)`
+      pop(q(el, '.stk'), (lt - 0.15) / 0.6)
+      q(el, '.bin').style.opacity = clamp((lt - 0.4) / 0.3)
+      const msg = c.message || '', typed = c.typed === false ? msg.length : Math.round(msg.length * clamp((lt - 0.7) / Math.max(1, D * 0.6 - 0.7)))
+      q(el, '.done').textContent = msg.slice(0, typed); q(el, '.cur').style.opacity = typed < msg.length && Math.floor(lt * 3) % 2 ? 1 : 0
+      const l = q(el, '.blink'); if (l) { const k = (lt - D * 0.45) / 0.5; l.style.opacity = clamp(k * 3); l.style.transform = `scale(${0.6 + 0.4 * spr(k)})` }
+    }
+  },
+  // les catégories de la fiche Google ; c.wrong (index) est signalée, c.remove la fait disparaître, c.lock montre la principale verrouillée
+  'cats': {
+    html: (c) => `<div class="gcard cats">${gHeader()}<div class="cth">Catégories</div><div class="chips">${c.items.map((t, i) => `<div class="chip${i === 0 ? ' prim' : ''}${i === c.wrong ? ' wrong' : ''}">${i === 0 ? (c.lock ? '🔒 ' : '★ ') : ''}${t}${i === c.wrong ? '<i>✕</i>' : ''}</div>`).join('')}</div>${c.button ? `<div class="cbtn">${c.button}</div>` : ''}</div>${c.sticker ? sticker(c.sticker, c.stickerColor || C.red, -5, 50, 30, 60) : ''}`,
+    anim(el, lt, D, c) {
+      pop(q(el, '.gcard'), lt / 0.6, 0.8)
+      qa(el, '.chip').forEach((ch, i) => { const k = (lt - 0.4 - i * 0.2) / 0.4; ch.style.opacity = clamp(k * 2); ch.style.transform = `scale(${spr(k)})` })
+      const w = q(el, '.chip.wrong')
+      if (w) { const pulse = clamp((lt - 1.2) / 0.3); w.style.boxShadow = `0 0 0 ${6 * pulse}px rgba(239,68,68,.45)`
+        if (c.remove) { const k = (lt - D * 0.5) / 0.6; w.style.opacity = 1 - eo(k); w.style.transform = `translateY(${eo(k) * 60}px) scale(${1 - 0.4 * eo(k)})`; w.style.maxWidth = (1 - eo((lt - D * 0.5 - 0.4) / 0.5)) * 600 + 'px' } }
+      const p = q(el, '.chip.prim'); if (p && c.lock) p.style.boxShadow = `0 0 0 ${4 + 3 * Math.sin(lt * 5)}px rgba(99,102,241,.55)`
+      const b = q(el, '.cbtn'); if (b) { const k = (lt - D * 0.3) / 0.5; b.style.opacity = clamp(k * 3); b.style.transform = `scale(${(0.7 + 0.3 * spr(k)) * (lt > D * 0.45 && lt < D * 0.5 ? 0.94 : 1)})` }
+      pop(q(el, '.stk'), (lt - 0.3) / 0.6)
     }
   },
   // l'appel à l'action : le rapport d'audit sur téléphone
@@ -249,4 +294,23 @@ const SCENE_CSS = `
 .aul{display:flex;justify-content:space-between;font-size:34px;padding:16px 0;border-bottom:2px solid #e2e8f0}
 .ctab{position:absolute;left:50%;bottom:30px;z-index:5;background:#4f46e5;color:#fff;font-size:78px;font-weight:800;letter-spacing:-.03em;padding:26px 56px;border-radius:36px;box-shadow:0 20px 70px rgba(79,70,229,.7);white-space:nowrap;text-align:center}
 .ctab span{display:block;font-family:'Geist Mono';font-size:36px;font-weight:600;margin-top:6px;color:#e0e7ff}
+.steps{position:absolute;left:110px;right:110px;top:200px;display:flex;flex-direction:column;gap:30px}
+.stp{display:flex;align-items:center;gap:34px;background:#16161a;border:3px solid #26262d;border-radius:34px;padding:30px 40px;font-size:58px;font-weight:700;color:#f8fafc;letter-spacing:-.02em}
+.stp b{display:flex;width:96px;height:96px;flex:none;border-radius:99px;background:#26262d;color:#a5b4fc;align-items:center;justify-content:center;font-family:'Geist Mono';font-size:48px}
+.stp.on{background:#4f46e5;border-color:#a5b4fc;box-shadow:0 20px 70px rgba(79,70,229,.6)}.stp.on b{background:#fff;color:#4f46e5}.stp.done b{background:#34d399;color:#0a0a0b}
+.bigv{position:absolute;left:0;right:0;top:250px;text-align:center;font-family:'Geist Mono';font-weight:700;font-size:330px;letter-spacing:-.05em;line-height:1}
+.bigx{position:absolute;left:15%;top:50%;height:26px;background:#ef4444;border-radius:13px;box-shadow:0 0 30px rgba(239,68,68,.7)}
+.bigc{position:absolute;left:110px;right:110px;top:640px;text-align:center;font-size:52px;line-height:1.25;font-weight:600;color:#d8dde5}
+.smsh{display:flex;align-items:center;gap:18px;padding:10px 30px 22px;border-bottom:2px solid #e2e8f0;font-size:34px}
+.smsl{padding:26px 26px;display:flex;flex-direction:column;gap:22px}
+.bin{align-self:flex-start;max-width:78%;background:#e2e8f0;border-radius:30px 30px 30px 8px;padding:22px 26px;font-size:30px;line-height:1.3}
+.bout{align-self:flex-end;max-width:84%;min-height:40px;background:#4f46e5;color:#fff;border-radius:30px 30px 8px 30px;padding:22px 26px;font-size:30px;line-height:1.32}
+.blink{align-self:flex-end;background:#eef2ff;color:#4338ca;border:3px solid #a5b4fc;border-radius:26px;padding:20px 26px;font-size:30px;font-weight:700}
+.gcard.cats{left:110px;right:110px;width:auto;top:200px;padding-bottom:34px}
+.cth{font-size:26px;font-weight:700;color:#4338ca;text-transform:uppercase;letter-spacing:.08em;padding:26px 32px 6px}
+.chips{display:flex;flex-wrap:wrap;gap:18px;padding:14px 32px}
+.chip{position:relative;white-space:nowrap;overflow:hidden;background:#eef2ff;color:#312e81;border:3px solid #c7d2fe;border-radius:99px;padding:16px 30px;font-size:36px;font-weight:600}
+.chip.prim{background:#4f46e5;color:#fff;border-color:#4f46e5}.chip.wrong{background:#fee2e2;color:#991b1b;border-color:#ef4444}
+.chip i{font-style:normal;margin-left:16px;color:#ef4444;font-weight:800}
+.cbtn{margin:24px 32px 0;display:inline-block;background:#ef4444;color:#fff;font-size:34px;font-weight:700;padding:18px 34px;border-radius:20px}
 `

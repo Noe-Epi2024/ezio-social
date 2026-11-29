@@ -1,0 +1,96 @@
+{
+  "id": "short-06-avis-24h",
+  "rubrique": "Geste SEO local",
+  "eyebrow": "Geste SEO local",
+  "note": "Exemple illustratif",
+  "audio": null,
+  "segments": [
+    {
+      "expr": "think",
+      "text": "Vous demandez un avis une semaine après ? Votre client est déjà passé à autre chose.",
+      "card": {
+        "kind": "big",
+        "value": "J+7",
+        "color": "#f87171",
+        "caption": "Le chantier est loin",
+        "cross": true,
+        "sticker": "Trop tard",
+        "stickerColor": "#ef4444"
+      },
+      "pose": {
+        "rpose": "rest"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Le bon moment, c'est dans les vingt-quatre heures, quand le service est encore tout frais.",
+      "card": {
+        "kind": "big",
+        "value": "24 h",
+        "color": "#34d399",
+        "caption": "Le service est encore frais",
+        "sticker": "Le bon moment",
+        "stickerColor": "#059669"
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Un : un message court, avec son nom et ce que vous avez fait pour lui.",
+      "card": {
+        "kind": "sms",
+        "to": "Mme Martin",
+        "message": "Bonjour Mme Martin, merci pour votre confiance hier ! Un petit avis aiderait vos voisins à nous trouver.",
+        "sticker": "1 · Un message court"
+      },
+      "pose": {
+        "count": 1
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Deux : le lien direct vers vos avis Google. Un clic, pas une recherche.",
+      "card": {
+        "kind": "sms",
+        "to": "Mme Martin",
+        "message": "Bonjour Mme Martin, merci pour votre confiance hier ! Un petit avis aiderait vos voisins à nous trouver.",
+        "typed": false,
+        "link": "Laisser un avis sur Google",
+        "sticker": "2 · Le lien direct"
+      },
+      "pose": {
+        "count": 2
+      }
+    },
+    {
+      "expr": "worried",
+      "text": "Trois : aucune contrepartie. Une remise contre un avis, Google l'interdit.",
+      "card": {
+        "kind": "big",
+        "value": "−10 %",
+        "color": "#fbbf24",
+        "caption": "contre un avis ? Interdit.",
+        "cross": true,
+        "sticker": "3 · Aucune contrepartie",
+        "stickerColor": "#ef4444"
+      },
+      "pose": {
+        "count": 3
+      }
+    },
+    {
+      "expr": "happy",
+      "text": "Combien d'avis récents sur votre fiche ? L'audit est gratuit : lien en bio.",
+      "card": {
+        "kind": "cta",
+        "title": "Audit gratuit",
+        "label": "Lien en bio ↗"
+      },
+      "pose": {
+        "rpose": "wave"
+      }
+    }
+  ]
+}

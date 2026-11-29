@@ -1,0 +1,104 @@
+{
+  "id": "short-05-categorie-de-trop",
+  "rubrique": "En coulisses",
+  "eyebrow": "En coulisses",
+  "note": "Exemple illustratif",
+  "audio": null,
+  "segments": [
+    {
+      "expr": "worried",
+      "text": "Une catégorie posée par erreur sur votre fiche, et vous sortez sur des recherches qui ne sont pas les vôtres.",
+      "card": {
+        "kind": "cats",
+        "items": [
+          "Plombier",
+          "Chauffagiste",
+          "Serrurier"
+        ],
+        "wrong": 2,
+        "sticker": "Une de trop"
+      },
+      "pose": {
+        "rpose": "rest"
+      }
+    },
+    {
+      "expr": "think",
+      "text": "Résultat : des appels pour un métier que vous ne faites pas.",
+      "card": {
+        "kind": "sms",
+        "to": "Inconnu",
+        "incoming": "Bonjour, vous ouvrez une porte claquée ce soir ?",
+        "message": "Désolé, nous ne sommes pas serruriers…",
+        "sticker": "Pas votre métier",
+        "stickerColor": "#ef4444"
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Cette semaine, EZIO sait la retirer : vous la choisissez, elle disparaît de la fiche.",
+      "card": {
+        "kind": "cats",
+        "items": [
+          "Plombier",
+          "Chauffagiste",
+          "Serrurier"
+        ],
+        "wrong": 2,
+        "remove": true,
+        "button": "Retirer « Serrurier »",
+        "sticker": "Nouveau",
+        "stickerColor": "#4f46e5"
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "La catégorie principale, elle, ne se retire pas : c'est la base de votre fiche.",
+      "card": {
+        "kind": "cats",
+        "items": [
+          "Plombier",
+          "Chauffagiste"
+        ],
+        "lock": true,
+        "sticker": "La principale reste",
+        "stickerColor": "#4f46e5"
+      },
+      "pose": {
+        "count": 1
+      }
+    },
+    {
+      "expr": "happy",
+      "text": "Et c'est vous qui décidez. Le moteur ne retire jamais une catégorie tout seul.",
+      "card": {
+        "kind": "big",
+        "value": "Vous",
+        "color": "#a5b4fc",
+        "caption": "Aucun retrait automatique",
+        "sticker": "Votre choix"
+      },
+      "pose": {
+        "rpose": "rest"
+      }
+    },
+    {
+      "expr": "happy",
+      "text": "Une catégorie de trop sur votre fiche ? L'audit est gratuit : lien en bio.",
+      "card": {
+        "kind": "cta",
+        "title": "Audit gratuit",
+        "label": "Lien en bio ↗"
+      },
+      "pose": {
+        "rpose": "wave"
+      }
+    }
+  ]
+}

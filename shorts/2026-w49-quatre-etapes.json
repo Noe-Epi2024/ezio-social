@@ -1,0 +1,101 @@
+{
+  "id": "short-04-quatre-etapes",
+  "rubrique": "Auto-healing",
+  "eyebrow": "Auto-healing",
+  "note": "Exemple illustratif",
+  "audio": null,
+  "segments": [
+    {
+      "expr": "worried",
+      "text": "Votre page passe de la troisième à la neuvième place. Qui s'en aperçoit ?",
+      "card": {
+        "kind": "big",
+        "value": "3 → 9",
+        "color": "#f87171",
+        "caption": "Votre page, sur Google",
+        "sticker": "Ça décroche",
+        "stickerColor": "#ef4444"
+      },
+      "pose": {
+        "rpose": "rest"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Un : le moteur repère la baisse. Chaque jour, il relit vos positions.",
+      "card": {
+        "kind": "steps",
+        "items": [
+          "Repérer",
+          "Choisir",
+          "Corriger",
+          "Prévenir"
+        ],
+        "active": 0
+      },
+      "pose": {
+        "count": 1
+      }
+    },
+    {
+      "expr": "think",
+      "text": "Deux : il choisit quoi soigner d'abord, avec un plafond par jour pour ne jamais s'emballer.",
+      "card": {
+        "kind": "steps",
+        "items": [
+          "Repérer",
+          "Choisir",
+          "Corriger",
+          "Prévenir"
+        ],
+        "active": 1,
+        "sticker": "Plafond par jour"
+      },
+      "pose": {
+        "count": 2
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Trois : il corrige. Il met l'article à jour, ou publie un post sur votre fiche.",
+      "card": {
+        "kind": "map",
+        "mode": "hole",
+        "sticker": "On corrige ici",
+        "color": "#4f46e5"
+      },
+      "pose": {
+        "count": 3
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Quatre : il vous prévient par e-mail. Et le lendemain, il remesure.",
+      "card": {
+        "kind": "steps",
+        "items": [
+          "Repérer",
+          "Choisir",
+          "Corriger",
+          "Prévenir"
+        ],
+        "active": 3
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "happy",
+      "text": "Voyez ce qu'il corrigerait chez vous : l'audit est gratuit, lien en bio.",
+      "card": {
+        "kind": "cta",
+        "title": "Audit gratuit",
+        "label": "Lien en bio ↗"
+      },
+      "pose": {
+        "rpose": "wave"
+      }
+    }
+  ]
+}

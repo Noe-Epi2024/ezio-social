@@ -1,0 +1,221 @@
+{
+ "week": "2026-w49",
+ "items": [
+  {
+   "id": "story-lun",
+   "format": "story",
+   "slides": [
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "title": "Votre dernier post Google date de *quand* ?",
+     "bullets": [
+      "Cherchez votre entreprise sur Google.",
+      "Regardez la date de votre dernière actualité.",
+      "Quoi publier chaque semaine : notre post de demain."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post-mar-post-google",
+   "format": "post",
+   "slides": [
+    {
+     "kind": "hook",
+     "eyebrow": "Geste SEO local",
+     "page": "01/06",
+     "title": "Un post Google par semaine : *quoi* publier ?",
+     "theme": "jour"
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Geste SEO local",
+     "page": "02/06",
+     "title": "Trois sujets qui *tournent*.",
+     "bullets": [
+      "Une offre : ce qui est en cours, avec sa date de fin.",
+      "Une nouveauté : un service, un horaire, un équipement.",
+      "Un conseil : la question qu'on vous pose le plus souvent."
+     ],
+     "theme": "jour"
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Geste SEO local",
+     "page": "03/06",
+     "title": "Le bon *format*.",
+     "bullets": [
+      "Une photo à vous, prise sur place, en JPG ou PNG.",
+      "Un texte court : Google refuse au-delà de 1 500 caractères.",
+      "Un seul bouton : appeler, réserver ou en savoir plus."
+     ],
+     "theme": "jour"
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Geste SEO local",
+     "page": "04/06",
+     "title": "Quand le *planifier*.",
+     "bullets": [
+      "Le même jour chaque semaine : la régularité est ce qui s'oublie le plus.",
+      "Avant un temps fort : fêtes, soldes, saison.",
+      "Préparez-en quatre d'un coup, en début de mois."
+     ],
+     "theme": "jour"
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Geste SEO local",
+     "page": "05/06",
+     "title": "Ce qu'il ne *remplace* pas.",
+     "bullets": [
+      "Une fiche complète : catégorie, horaires, services.",
+      "Des avis récents, et vos réponses.",
+      "Un post entretient la fiche ; il ne la porte pas à lui seul."
+     ],
+     "theme": "jour"
+    },
+    {
+     "kind": "cta",
+     "page": "06/06",
+     "eyebrow": "Votre tour",
+     "title": "Votre fiche est *vivante* ?",
+     "body": "Audit gratuit de votre fiche Google, point par point."
+    }
+   ]
+  },
+  {
+   "id": "post-jeu-ville-voisine",
+   "format": "post",
+   "slides": [
+    {
+     "kind": "hook",
+     "eyebrow": "Le radar",
+     "page": "01/06",
+     "title": "La ville voisine vous *cherche*. Vous voit-elle ?"
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Le radar",
+     "page": "02/06",
+     "title": "Ce que la distance *impose*.",
+     "bullets": [
+      "Google classe la carte sur trois critères : pertinence, distance, notoriété.",
+      "Plus la recherche est loin de votre adresse, plus la distance pèse.",
+      "Dans la ville voisine, les entreprises installées sur place partent devant."
+     ]
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Le radar",
+     "page": "03/06",
+     "title": "Ce que Google *interdit*.",
+     "bullets": [
+      "Une fausse adresse ou un bureau fictif : contraire aux règles de Google.",
+      "Une seconde fiche sans local réel sur place : même règle.",
+      "Le risque : une fiche suspendue."
+     ]
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Le radar",
+     "page": "04/06",
+     "title": "Ce qui *reste* possible.",
+     "bullets": [
+      "Une page de votre site par ville servie, avec vos vrais chantiers là-bas.",
+      "Des avis de clients de cette ville.",
+      "Des posts Google sur vos interventions dans le secteur."
+     ]
+    },
+    {
+     "kind": "text",
+     "eyebrow": "Le radar",
+     "page": "05/06",
+     "title": "Mesurez-la *à part*.",
+     "bullets": [
+      "EZIO relève chaque mot-clé qui vise une autre ville, une fois par semaine.",
+      "Sur 9 points autour du centre de la ville visée.",
+      "Votre rang typique, votre part de top 3, et les avis des 3 premiers."
+     ]
+    },
+    {
+     "kind": "cta",
+     "page": "06/06",
+     "eyebrow": "Votre tour",
+     "title": "Jusqu'où *porte* votre fiche ?",
+     "body": "Audit gratuit de votre visibilité Google, point par point."
+    }
+   ]
+  },
+  {
+   "id": "story-ven",
+   "format": "story",
+   "slides": [
+    {
+     "kind": "text",
+     "eyebrow": "Le radar",
+     "title": "La ville d'à côté vous *trouve* ?",
+     "bullets": [
+      "Tapez votre métier suivi de la ville voisine.",
+      "Regardez la carte : êtes-vous dans les 3 premiers ?",
+      "Ce qui marche, ce qui est interdit : notre post d'hier."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post-sam-calendrier",
+   "format": "post",
+   "slides": [
+    {
+     "kind": "hook",
+     "eyebrow": "En coulisses",
+     "page": "01/05",
+     "title": "Ce qu'EZIO publiera pour vous, *jour par jour*."
+    },
+    {
+     "kind": "text",
+     "eyebrow": "En coulisses",
+     "page": "02/05",
+     "title": "Le calendrier de l'*autopilote*.",
+     "bullets": [
+      "Sur le tableau de bord : les 14 prochains jours.",
+      "Vos articles et posts récurrents, vos contenus datés, la campagne de la semaine.",
+      "Chaque ligne dit si elle part seule, à quelle heure, ou attend votre validation."
+     ]
+    },
+    {
+     "kind": "text",
+     "eyebrow": "En coulisses",
+     "page": "03/05",
+     "title": "Deux gestes, *sans menu*.",
+     "bullets": [
+      "« Passer cette semaine » : la prochaine génération glisse de sept jours.",
+      "« Mettre en pause » : la ligne s'arrête.",
+      "Budget de la semaine atteint ? La ligne l'affiche, rien n'est caché."
+     ]
+    },
+    {
+     "kind": "text",
+     "eyebrow": "En coulisses",
+     "page": "04/05",
+     "title": "Vous choisissez le *rythme*.",
+     "bullets": [
+      "Combien de contenus par semaine, dans la limite de votre forfait.",
+      "Ligne par ligne : « Publier sans relecture », ou un brouillon à valider.",
+      "Sans relecture, un article ne part seul qu'au-dessus de 8,5/10 de note de qualité."
+     ]
+    },
+    {
+     "kind": "cta",
+     "page": "05/05",
+     "eyebrow": "Votre tour",
+     "title": "Votre visibilité, en *pilote automatique* ?",
+     "body": "Commencez par l'audit gratuit de votre fiche Google."
+    }
+   ]
+  }
+ ]
+}
