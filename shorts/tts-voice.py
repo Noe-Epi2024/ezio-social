@@ -141,7 +141,7 @@ def main():
         if a is None or not ok(a):
             takes = []
             for k in range(5):
-                x = say(s['text'], voice, key); takes.append(x); time.sleep(6)
+                x = say(s.get('say', s['text']), voice, key); takes.append(x); time.sleep(6)  # « say » : graphie lue à voix haute (ex. Ézio), « text » reste le sous-titre
                 if ok(x): break
                 print(f"  phrase {i + 1} : prise de {len(x) / SR:.2f} s pour ≈ {expect:.1f} s attendues, nouvelle prise")
             a = min(takes, key=lambda x: abs(len(x) / SR - expect))

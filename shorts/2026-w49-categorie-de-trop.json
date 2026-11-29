@@ -55,7 +55,8 @@
       },
       "pose": {
         "rpose": "point"
-      }
+      },
+      "say": "Cette semaine, Ézio sait la retirer : vous la choisissez, elle disparaît de la fiche."
     },
     {
       "expr": "explain",
