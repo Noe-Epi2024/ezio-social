@@ -112,6 +112,51 @@
       "media_id": "17919107364542595"
     }
   ],
-  "ready_not_published": [],
-  "approved_pending": []
+  "ready_not_published": [
+    {
+      "id": "reel-04-quatre-etapes",
+      "spec": "shorts/2026-w49-quatre-etapes.json",
+      "attend": "voix",
+      "slot": "2026-11-30T17:00:00Z"
+    },
+    {
+      "id": "reel-05-categorie-de-trop",
+      "spec": "shorts/2026-w49-categorie-de-trop.json",
+      "attend": "voix",
+      "slot": "2026-12-02T17:00:00Z"
+    },
+    {
+      "id": "reel-06-avis-24h",
+      "spec": "shorts/2026-w49-avis-24h.json",
+      "attend": "voix",
+      "slot": "2026-12-04T17:00:00Z"
+    }
+  ],
+  "approved_pending": [
+    {
+      "id": "w49-story-lun",
+      "slot": "2026-11-30T11:00:00Z",
+      "type": "story"
+    },
+    {
+      "id": "w49-post-mar-post-google",
+      "slot": "2026-12-01T11:00:00Z",
+      "type": "carousel"
+    },
+    {
+      "id": "w49-post-jeu-ville-voisine",
+      "slot": "2026-12-03T11:00:00Z",
+      "type": "carousel"
+    },
+    {
+      "id": "w49-story-ven",
+      "slot": "2026-12-04T11:00:00Z",
+      "type": "story"
+    },
+    {
+      "id": "w49-post-sam-calendrier",
+      "slot": "2026-12-05T09:00:00Z",
+      "type": "carousel"
+    }
+  ]
 }
