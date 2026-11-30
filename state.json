@@ -118,6 +118,14 @@
       "rubrique": "Geste SEO local",
       "sujet": "Relais : votre dernier post Google date de quand ?",
       "media_id": "18129400994489740"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "reel-04-quatre-etapes",
+      "type": "reel",
+      "rubrique": "Auto-healing",
+      "sujet": "Ce que fait EZIO quand un mot-clé décroche (les 4 étapes)",
+      "media_id": "18140919544654929"
     }
   ],
   "ready_not_published": [],
@@ -141,11 +149,6 @@
       "id": "w49-post-sam-calendrier",
       "slot": "2026-12-05T09:00:00Z",
       "type": "carousel"
-    },
-    {
-      "id": "reel-04-quatre-etapes",
-      "slot": "2026-11-30T17:00:00Z",
-      "type": "reel"
     },
     {
       "id": "reel-05-categorie-de-trop",

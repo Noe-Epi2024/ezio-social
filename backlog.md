@@ -19,7 +19,7 @@
 - Rayon de 1 km, 3 km, 5 km : quelle grille pour quel métier
 
 ## Boucle fermée
-- Ce que fait EZIO quand un mot-clé décroche (les 4 étapes)
+- ~~Ce que fait EZIO quand un mot-clé décroche (les 4 étapes)~~ (Reel publié le 30/11)
 - Une page en 11e position : la campagne de la semaine pour la pousser en 1re page
 - Article qui vieillit : détecter le décrochage avant la chute
 
