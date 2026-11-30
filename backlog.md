@@ -40,3 +40,8 @@
 - Un post Google par semaine sur votre fiche : quoi publier (offre, nouveauté, conseil), quand le planifier, ce que ça ne remplace pas ; dernière slide vers ezioseo.com/help/google-posts
 - Optimiser sa fiche Google en 6 slides : catégories, description, horaires, services, photos, avis, un critère par slide ; dernière slide vers l'audit gratuit (ezioseo.com/roi)
 - Être trouvé sur Google Maps dans la ville d'à côté : ce que la distance permet, ce qu'elle interdit, et comment le mesurer ; dernière slide vers ezioseo.com/help/target-city
+
+## Issus des articles du blog (SEO S49, 30/11) — carrousels relais
+- Obtenir plus d'avis Google sans enfreindre les règles : quand demander, comment (lien direct, QR code), ce qui est interdit (avis achetés, contreparties, filtrage) ; dernière slide vers ezioseo.com/help/review-replies
+- Les 3 critères du classement Google Maps (pertinence, distance, notoriété), un critère par slide avec le levier que vous contrôlez ; dernière slide vers ezioseo.com/docs/local-seo
+- Votre fiche Google a changé sans vous : qui peut la modifier, comment le repérer, comment rétablir la bonne version ; dernière slide vers ezioseo.com/help/listing-upkeep
