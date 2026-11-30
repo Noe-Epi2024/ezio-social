@@ -110,15 +110,18 @@
       "rubrique": "Geste SEO local",
       "sujet": "Vos horaires exceptionnels (fêtes, congés)",
       "media_id": "17919107364542595"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "w49-story-lun",
+      "type": "story",
+      "rubrique": "Geste SEO local",
+      "sujet": "Relais : votre dernier post Google date de quand ?",
+      "media_id": "18129400994489740"
     }
   ],
   "ready_not_published": [],
   "approved_pending": [
-    {
-      "id": "w49-story-lun",
-      "slot": "2026-11-30T11:00:00Z",
-      "type": "story"
-    },
     {
       "id": "w49-post-mar-post-google",
       "slot": "2026-12-01T11:00:00Z",
