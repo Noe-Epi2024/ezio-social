@@ -126,15 +126,18 @@
       "rubrique": "Auto-healing",
       "sujet": "Ce que fait EZIO quand un mot-clé décroche (les 4 étapes)",
       "media_id": "18140919544654929"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "w49-post-mar-post-google",
+      "type": "carousel",
+      "rubrique": "Geste SEO local",
+      "sujet": "Un post Google par semaine : quoi publier, quand, ce que ça ne remplace pas",
+      "media_id": "18138418615786300"
     }
   ],
   "ready_not_published": [],
   "approved_pending": [
-    {
-      "id": "w49-post-mar-post-google",
-      "slot": "2026-12-01T11:00:00Z",
-      "type": "carousel"
-    },
     {
       "id": "w49-post-jeu-ville-voisine",
       "slot": "2026-12-03T11:00:00Z",
