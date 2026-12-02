@@ -134,6 +134,14 @@
       "rubrique": "Geste SEO local",
       "sujet": "Un post Google par semaine : quoi publier, quand, ce que ça ne remplace pas",
       "media_id": "18138418615786300"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "reel-05-categorie-de-trop",
+      "type": "reel",
+      "rubrique": "En coulisses",
+      "sujet": "Retirer une catégorie secondaire de la fiche (PR #285)",
+      "media_id": "18114923369616562"
     }
   ],
   "ready_not_published": [],
@@ -152,11 +160,6 @@
       "id": "w49-post-sam-calendrier",
       "slot": "2026-12-05T09:00:00Z",
       "type": "carousel"
-    },
-    {
-      "id": "reel-05-categorie-de-trop",
-      "slot": "2026-12-02T17:00:00Z",
-      "type": "reel"
     },
     {
       "id": "reel-06-avis-24h",
