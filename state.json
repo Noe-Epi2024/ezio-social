@@ -142,15 +142,18 @@
       "rubrique": "En coulisses",
       "sujet": "Retirer une catégorie secondaire de la fiche (PR #285)",
       "media_id": "18114923369616562"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "w49-post-jeu-ville-voisine",
+      "type": "carousel",
+      "rubrique": "Le radar",
+      "sujet": "Être trouvé sur Google Maps dans la ville d'à côté",
+      "media_id": "18126596341933115"
     }
   ],
   "ready_not_published": [],
   "approved_pending": [
-    {
-      "id": "w49-post-jeu-ville-voisine",
-      "slot": "2026-12-03T11:00:00Z",
-      "type": "carousel"
-    },
     {
       "id": "w49-story-ven",
       "slot": "2026-12-04T11:00:00Z",

@@ -39,7 +39,7 @@
 ## Issus des articles du blog (SEO S48, 23/11) — carrousels relais
 - ~~Un post Google par semaine sur votre fiche : quoi publier (offre, nouveauté, conseil), quand le planifier, ce que ça ne remplace pas~~ (carrousel publié le 01/12)
 - Optimiser sa fiche Google en 6 slides : catégories, description, horaires, services, photos, avis, un critère par slide ; dernière slide vers l'audit gratuit (ezioseo.com/roi)
-- Être trouvé sur Google Maps dans la ville d'à côté : ce que la distance permet, ce qu'elle interdit, et comment le mesurer ; dernière slide vers ezioseo.com/help/target-city
+- ~~Être trouvé sur Google Maps dans la ville d'à côté : ce que la distance permet, ce qu'elle interdit, et comment le mesurer~~ (carrousel publié le 03/12)
 
 ## Issus des articles du blog (SEO S49, 30/11) — carrousels relais
 - Obtenir plus d'avis Google sans enfreindre les règles : quand demander, comment (lien direct, QR code), ce qui est interdit (avis achetés, contreparties, filtrage) ; dernière slide vers ezioseo.com/help/review-replies
