@@ -150,15 +150,18 @@
       "rubrique": "Le radar",
       "sujet": "Être trouvé sur Google Maps dans la ville d'à côté",
       "media_id": "18126596341933115"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "w49-story-ven",
+      "type": "story",
+      "rubrique": "Le radar",
+      "sujet": "Relais : la ville d'à côté vous trouve ?",
+      "media_id": "18133014235872571"
     }
   ],
   "ready_not_published": [],
   "approved_pending": [
-    {
-      "id": "w49-story-ven",
-      "slot": "2026-12-04T11:00:00Z",
-      "type": "story"
-    },
     {
       "id": "w49-post-sam-calendrier",
       "slot": "2026-12-05T09:00:00Z",
