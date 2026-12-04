@@ -158,6 +158,14 @@
       "rubrique": "Le radar",
       "sujet": "Relais : la ville d'à côté vous trouve ?",
       "media_id": "18133014235872571"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "reel-06-avis-24h",
+      "type": "reel",
+      "rubrique": "Geste SEO local",
+      "sujet": "Demander un avis au bon moment : la règle des 24 heures",
+      "media_id": "17942612766123672"
     }
   ],
   "ready_not_published": [],
@@ -166,11 +174,6 @@
       "id": "w49-post-sam-calendrier",
       "slot": "2026-12-05T09:00:00Z",
       "type": "carousel"
-    },
-    {
-      "id": "reel-06-avis-24h",
-      "slot": "2026-12-04T17:00:00Z",
-      "type": "reel"
     }
   ]
 }

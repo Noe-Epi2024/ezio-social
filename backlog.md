@@ -8,7 +8,7 @@
 - Les attributs de fiche que vos concurrents oublient (paiement, accessibilité, prise de rendez-vous)
 - La description de fiche : ce qu'elle doit dire en 750 caractères
 - Les Questions-réponses de la fiche : les remplir vous-même avant les autres
-- Demander un avis au bon moment : la règle des 24 heures après la prestation
+- ~~Demander un avis au bon moment : la règle des 24 heures après la prestation~~ (Reel publié le 04/12)
 - Un post Google par semaine : ce que ça change, ce que ça ne change pas
 - Le nom de l'établissement : pourquoi y glisser des mots-clés est risqué
 
