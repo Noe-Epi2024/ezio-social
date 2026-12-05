@@ -13,20 +13,33 @@ Ce fichier est la source de vérité des tâches hebdomadaires. Le compte est **
 
 ## Rythme hebdomadaire (heures de Paris)
 
+**Révisé avec Noé le 05/12/2026** (voir « Approche révisée » plus bas) : moins de volume, tout sur les Reels.
+
 | Jour | Contenu | Créneau Paris |
 | --- | --- | --- |
-| Lundi | Story | 12 h 00 |
 | Lundi | Reel Scout | 18 h 00 |
-| Mardi | Post (carrousel de préférence) | 12 h 00 |
 | Mercredi | Reel Scout | 18 h 00 |
-| Jeudi | Post | 12 h 00 |
-| Vendredi | Story | 12 h 00 |
+| Jeudi | Carrousel (un seul par semaine) | 12 h 00 |
 | Vendredi | Reel Scout | 18 h 00 |
-| Samedi | Post | 10 h 00 |
 
-Décidé avec Noé le 22/11/2026 : 2 à 3 Reels Scout par semaine **en plus** des 3 posts et 2 stories. La story du vendredi passe de 18 h à 12 h pour laisser 18 h au Reel. Si Noé n'enregistre que deux voix, on garde lundi et mercredi.
+Plus de stories tant que le compte a moins de 100 abonnés : personne ne les voit. Le carrousel sert à garnir le profil et à être enregistré, pas à toucher des inconnus.
 
 Paris est à UTC+1 en hiver, UTC+2 en été ; Melbourne à UTC+11 en été austral, UTC+10 sinon. Calculer chaque créneau en UTC au moment de planifier.
+
+## Approche révisée (décidée avec Noé le 05/12/2026)
+
+**Le constat (17/11 → 04/12, 22 publications, 6 abonnés)** : aucun abonnement venu d'une publication, 0 clic sur le lien en bio. Les carrousels touchent 4 à 13 comptes, presque tous abonnés. Seuls les Reels atteignent des inconnus, et seulement quand ils retiennent : « Avis négatif » (151 non-abonnés, 49 % passent avant 3 s) et « La moyenne ment » (110, 41 %) ; les quatre suivants ont 67 à 86 % de passage avant 3 s et 1 à 18 non-abonnés. Instagram teste un Reel sur un petit échantillon d'inconnus et coupe s'il ne retient pas.
+
+**Les règles qui en découlent :**
+
+1. **L'ouverture d'un Reel décide de tout.** La première phrase est un problème vécu par un commerçant, dit et écrit à l'écran en gros dès la première image (« Vous êtes 1er devant chez vous. À 2 km, vous n'existez plus. »). Jamais une notion, un chiffre seul ou un nom de fonction en ouverture (« J+7 », « 3 → 9 », « Cette semaine, EZIO… » ont échoué). Varier le décor de la première seconde d'un Reel à l'autre : la même ouverture Scout + fond sombre, reconnue, fait passer.
+2. **Scout n'est pas la première image.** Le premier segment montre la situation (une recherche, une fiche, un avis, une carte) ; Scout entre au deuxième segment en commentateur. Quand c'est possible, la première image est une **vraie** capture (fournie par Noé, ou issue d'un « Audit en direct » consenti) plutôt qu'une maquette.
+3. **Reels d'essai (A/B d'ouverture)** : chaque Reel est produit en deux versions qui ne diffèrent que par la première phrase et la première image. Les deux se publient comme Reels d'essai (`create_video_post` avec `trial_params: {graduation_strategy: "MANUAL"}`) : Instagram ne les montre qu'à des non-abonnés. 48 h après, lire `media_reel_skip_rate` et `media_reach` des deux ; dans le bilan suivant, dire à Noé laquelle partager à ses abonnés (un geste dans l'app Instagram) et consigner l'ouverture gagnante dans `state.json` (champ `hook_test`). Les deux versions sont soumises à l'accord de Noé comme tout contenu.
+4. **Du vrai plutôt que de l'illustratif : la série « Audit en direct ».** Un commerçant de l'entourage de Noé accepte **par écrit** (Noé le confirme dans la conversation) qu'on montre sa fiche, sa carte réelle, ce qu'EZIO trouve, puis l'évolution les semaines suivantes. Rien n'est montré sans cet accord écrit. Le Reel identifie le commerçant (`user_tags`) ; un carrousel de la série peut être publié en collaboration (`collaborators` existe sur `create_carousel_post` et `create_image_post`, **pas** sur `create_video_post`). Tant qu'aucun commerçant n'a donné son accord, les Reels restent sur des cas illustratifs, avec la règle 2 non négociable n° 2.
+5. **Voix** : la voix de synthèse reste la règle. Noé ne montre pas son visage et n'enregistre pas sa voix (décision du 05/12) : ne jamais le lui proposer.
+6. **Engagement manuel, par Noé** : 15 minutes par jour à commenter utilement les comptes de commerçants et d'artisans de sa zone. Fait à la main par Noé, ce n'est pas l'automatisation interdite par la règle 5. Claude ne le fait jamais à sa place ; il peut proposer chaque semaine 5 comptes ou sujets pertinents.
+7. **Un seul tableau de bord dans le bilan hebdomadaire**, par Reel : part de passage avant 3 s (objectif : **moins de 50 %**), portée auprès des non-abonnés, temps de visionnage moyen ; pour le compte : abonnés et clics sur le lien en bio (`profile_links_taps`). Comparer à la semaine précédente.
+8. **Question ouverte** : si la cible principale est l'agence plutôt que l'artisan, LinkedIn est probablement le meilleur canal pour elle ; Instagram vise les commerçants eux-mêmes.
 
 ## Les 5 rubriques (rotation)
 
@@ -38,7 +51,7 @@ Paris est à UTC+1 en hiver, UTC+2 en été ; Melbourne à UTC+11 en été austr
 | Visibilité IA | `Visibilité IA` | Nuit | Qui les assistants recommandent, comment être cité |
 | Sous le capot | `En coulisses` | Nuit | Une fonction livrée cette semaine (lire les PR fusionnées du repo EZIO), une décision produit |
 
-Une semaine type : 1 Geste SEO local (thème Jour, pour rythmer la grille du profil) + 2 rubriques Nuit différentes. Ne pas répéter une rubrique deux semaines de suite au même créneau. Les sujets déjà publiés sont dans `state.json` : ne jamais refaire un sujet.
+Depuis le 05/12 : 3 Reels de rubriques différentes et 1 carrousel par semaine, le carrousel alternant thème Jour (Geste SEO local) et Nuit d'une semaine à l'autre. Ne pas répéter une rubrique deux semaines de suite au même créneau. Les sujets déjà publiés sont dans `state.json` : ne jamais refaire un sujet.
 
 ## Sources d'inspiration, par ordre de priorité
 
@@ -57,11 +70,13 @@ Une semaine type : 1 Geste SEO local (thème Jour, pour rythmer la grille du pro
 - Copier les JPEG dans `public/AAAA-wNN/<id>/<n>.jpg`, commit, push sur `main`. URL publique : `https://raw.githubusercontent.com/Noe-Epi2024/ezio-social/main/public/...` — vérifier avec `curl -sI` (200, `content-type: image/jpeg`) **avant** de proposer la publication.
 - **Vidéos (Reels)** : raw.githubusercontent sert les `.mp4` en `application/octet-stream` (vérifié le 14/11). Tenter l'URL raw ; si Windsor/Instagram la refuse, utiliser l'URL GitHub Pages `https://noe-epi2024.github.io/ezio-social/public/...` (à condition que Noé ait activé Pages : Settings → Pages → branche `main`, dossier `/`), sinon prévenir Noé. Ne jamais inventer une autre forme d'hébergement.
 
-## Reels Scout (voix de Noé)
+## Reels Scout (voix de synthèse)
 
 Scout, la mascotte (design system « EZIO Instagram », § 10 et 11), présente chaque Reel avec la voix de Noé.
 
-1. **Dimanche, dans la session hebdomadaire** : en plus du lot, rédiger 2 à 3 scripts de 30 à 50 s (une phrase par carte, 7 cartes au plus, la dernière = audit gratuit, lien en bio). Une spec par Reel : `shorts/AAAA-wNN-<id>.json` (format de `shorts/s01-avis-negatif.json` : texte, carte, expression et geste de chaque phrase). La voix se génère ensuite par synthèse (point 3).
+1. **Dimanche, dans la session hebdomadaire** : rédiger 3 scripts de 20 à 35 s (une phrase par carte, 7 cartes au plus, la dernière = audit gratuit, lien en bio), chacun avec **deux ouvertures** à tester (voir « Approche révisée », règles 1 à 3). Une spec par Reel : `shorts/AAAA-wNN-<id>.json` (format de `shorts/s01-avis-negatif.json` : texte, carte, expression et geste de chaque phrase). La voix se génère ensuite par synthèse (point 3).
+   - **Champs d'ouverture (ajoutés le 05/12)** : sur le premier segment, `"noScout": true` retire Scout (il entre en fondu au segment suivant) et `"hook": "Texte *surligné*"` écrit la phrase-problème en gros en haut de l'écran dès la première image ; la scène du premier segment est alors visible dès l'image 0. Les deux versions A/B d'un Reel = deux specs `shorts/AAAA-wNN-<id>-a.json` / `-b.json` qui ne diffèrent que par le premier segment.
+   - Le champ `say` d'un segment donne la graphie lue par la voix quand elle diffère du sous-titre (« Ézio » pour « EZIO », sinon la synthèse le prononce mal).
 2. **Rotation** : les Reels suivent les 5 rubriques comme les posts, sans reprendre un sujet de `state.json` ni le sujet d'un post de la même semaine.
 3. **Voix de synthèse (décidé avec Noé le 22/11/2026)** : Noé n'enregistre plus. La voix de Scout est la voix « Charon » de la synthèse vocale de Google (`gemini-3.8-flash-tts`), générée phrase par phrase :
    `GEMINI_API_KEY=… python3 shorts/tts-voice.py shorts/<spec>.json out/voix/<id>.wav`, puis `node shorts/render-short.mjs shorts/<spec>.json out/voix/<id>.wav --cuts $(cat out/voix/<id>.wav.cuts) --words out/voix/<id>.wav.words.json`. `--words` cale chaque mot des sous-titres sur la voix. Le service renvoie un WAV complet : son en-tête, lu comme du son, faisait un bruit parasite (corrigé dans `pcm_from`).

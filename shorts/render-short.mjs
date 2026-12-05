@@ -114,12 +114,15 @@ html,body{margin:0;background:#0a0a0b}
 .cap span{opacity:.45}.cap span.on{opacity:1;color:#fff}.cap span.now{color:#a5b4fc;opacity:1}
 .foot{position:absolute;right:84px;top:78px;gap:24px;display:flex;justify-content:space-between;align-items:center;font-family:'Geist Mono';font-size:24px;color:#a4adbd}
 .bar{position:absolute;left:0;top:0;height:10px;background:#6366f1}
+.hook{position:absolute;left:70px;right:70px;top:150px;z-index:9;font-size:86px;font-weight:800;line-height:1.02;letter-spacing:-.035em;color:#fff;-webkit-text-stroke:2px #0a0a0b;paint-order:stroke fill;text-shadow:0 6px 30px rgba(0,0,0,.85)}
+.hook em{font-style:normal;color:#a5b4fc}
 \n${SCENE_CSS}</style></head><body><div id="s">
 <div class="bar" id="bar"></div>
 <div class="eyebrow">${esc(spec.eyebrow)}</div>
 <div id="stage"></div>
 <div id="mascot"></div>
 <div class="cap" id="cap"></div>
+<div class="hook" id="hook"></div>
 <div class="foot"><img src="${A('mark-white.svg')}" style="height:52px"><span>${esc(spec.note || '@ezio.seo')}</span></div>
 </div>
 <script>${SCOUT_SRC}</script><script>${SCENES_SRC}</script><script>
@@ -147,7 +150,7 @@ window.render=function(f){
   if(t<TIMES[0].start) si=0;
   // cartes : entrée en ressort, sortie en glissé
   // scènes : entrée et sortie en balayage flou (comme un mouvement de caméra rapide), dérive lente pendant la phrase
-  SEG.forEach((s,i)=>{const el=$('c'+i),a=TIMES[i].start-0.2,b=TIMES[i+1]?TIMES[i+1].start-0.2:1e9;
+  SEG.forEach((s,i)=>{const el=$('c'+i),a=i===0&&s.hook?-1:TIMES[i].start-0.2,b=TIMES[i+1]?TIMES[i+1].start-0.2:1e9;
     if(t<a-0.01||t>b+0.3){el.style.opacity=0;return}
     const kin=ease((t-a)/0.3),kout=t>b?ease((t-b)/0.3):0,sc=SCENES[s.card.kind];
     el.style.opacity=1;
@@ -163,6 +166,12 @@ window.render=function(f){
   const tilt=Math.sin(t*1.3)*2.5+(talk?Math.sin(t*4.7)*1.8:0);
   const bt=(t+0.7)%3.4, blink=bt<0.14?Math.abs(Math.cos(bt/0.14*Math.PI)):1;
   const wave=pose.rpose==='wave'?((t*0.9)%1):0;
+  // « noScout » : Scout absent du segment (ouverture sur la situation), il entre en fondu au segment suivant
+  const prevNo=si>0&&SEG[si-1].noScout;
+  $('mascot').style.opacity=S.noScout?0:(prevNo?ease((t-TIMES[si].start+0.2)/0.45):1);
+  // « hook » : phrase écrite en gros à l'écran dès la première image du segment (*mot* surligné)
+  const hk=$('hook'); if(S.hook){const k=si===0?1:spring((t-TIMES[si].start+0.2)/0.4);hk.style.opacity=Math.min(1,k*2);hk.style.transform='scale('+(0.85+0.15*k)+')';
+    const h=S.hook.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\\*(.+?)\\*/g,'<em>$1</em>');if(hk.dataset.h!==h){hk.innerHTML=h;hk.dataset.h=h}}else{hk.style.opacity=0}
   $('mascot').innerHTML=scoutSvg({id:'m',variant:'casque',expr:S.expr==='calm'?'neutral':S.expr,mouth:Math.min(1,v*1.1),blink,
     look:[Math.sin(t*0.7)*0.4,(pose.rpose==='point'?-0.5:-0.2)+Math.sin(t*0.9)*0.15],count:pose.count||0,rpose:pose.rpose||'rest',wave,
     tilt,bob,glow:0.55+v*0.45,size:600});
