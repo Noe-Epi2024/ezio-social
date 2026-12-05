@@ -166,14 +166,16 @@
       "rubrique": "Geste SEO local",
       "sujet": "Demander un avis au bon moment : la règle des 24 heures",
       "media_id": "17942612766123672"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "w49-post-sam-calendrier",
+      "type": "carousel",
+      "rubrique": "En coulisses",
+      "sujet": "Le calendrier de l'autopilote sur 14 jours (PR #299, #301)",
+      "media_id": "18130789618909977"
     }
   ],
   "ready_not_published": [],
-  "approved_pending": [
-    {
-      "id": "w49-post-sam-calendrier",
-      "slot": "2026-12-05T09:00:00Z",
-      "type": "carousel"
-    }
-  ]
+  "approved_pending": []
 }
