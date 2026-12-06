@@ -1,0 +1,86 @@
+{
+  "id": "short-07-zone-perdue-a",
+  "rubrique": "Le radar",
+  "eyebrow": "Le radar",
+  "note": "Exemple illustratif",
+  "audio": null,
+  "segments": [
+    {
+      "expr": "think",
+      "text": "Tout un quartier tape « plombier » et appelle votre concurrent. Vous ne le voyez pas.",
+      "card": {
+        "kind": "map",
+        "mode": "hole",
+        "acts": false
+      },
+      "pose": {
+        "rpose": "rest"
+      },
+      "noScout": true,
+      "hook": "Tout un quartier appelle *votre concurrent*."
+    },
+    {
+      "expr": "explain",
+      "text": "Depuis votre boutique, vous êtes bien placé. Alors vous pensez que tout va bien.",
+      "card": {
+        "kind": "map",
+        "mode": "grid"
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Mais votre rang change d'une rue à l'autre. Une grille le mesure, point par point.",
+      "card": {
+        "kind": "map",
+        "mode": "spread",
+        "sticker": "Rue par rue",
+        "color": "#4f46e5"
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "worried",
+      "text": "Là, toute une zone est rouge : un concurrent y tient la première place.",
+      "card": {
+        "kind": "map",
+        "mode": "hole",
+        "acts": false,
+        "sticker": "Zone perdue"
+      },
+      "pose": {
+        "rpose": "rest"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "C'est là qu'EZIO agit : la fiche, un post, un article, pour cette zone.",
+      "card": {
+        "kind": "map",
+        "mode": "hole",
+        "sticker": "On agit ici",
+        "color": "#059669"
+      },
+      "pose": {
+        "count": 3
+      },
+      "say": "C'est là qu'Ézio agit : la fiche, un post, un article, pour cette zone."
+    },
+    {
+      "expr": "happy",
+      "text": "Où sont vos zones perdues ? L'audit est gratuit : lien en bio.",
+      "card": {
+        "kind": "cta",
+        "title": "Audit gratuit",
+        "label": "Lien en bio ↗"
+      },
+      "pose": {
+        "rpose": "wave"
+      }
+    }
+  ]
+}

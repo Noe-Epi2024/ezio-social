@@ -1,0 +1,97 @@
+{
+  "id": "short-09-nom-de-fiche-b",
+  "rubrique": "Geste SEO local",
+  "eyebrow": "Geste SEO local",
+  "note": "Exemple illustratif",
+  "audio": null,
+  "segments": [
+    {
+      "expr": "worried",
+      "text": "Votre fiche Google a disparu du jour au lendemain ? Regardez d'abord son nom.",
+      "card": {
+        "kind": "gname",
+        "mode": "suspended",
+        "extra": " · Plombier pas cher Lyon"
+      },
+      "pose": {
+        "rpose": "rest"
+      },
+      "noScout": true,
+      "hook": "Votre fiche a *disparu* de Google ?"
+    },
+    {
+      "expr": "explain",
+      "text": "Le nom de la fiche, c'est le nom réel : celui de votre enseigne.",
+      "card": {
+        "kind": "big",
+        "value": "Nom réel",
+        "color": "#34d399",
+        "caption": "celui de votre enseigne",
+        "sticker": "La règle",
+        "stickerColor": "#059669",
+        "size": 170
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Y ajouter un métier, une ville ou un slogan, les règles de Google l'interdisent.",
+      "card": {
+        "kind": "steps",
+        "items": [
+          "Un métier",
+          "Une ville",
+          "Un slogan"
+        ],
+        "sticker": "Interdit",
+        "color": "#ef4444"
+      },
+      "pose": {
+        "count": 3
+      }
+    },
+    {
+      "expr": "worried",
+      "text": "Le risque : une fiche suspendue, qui disparaît de Google Maps avec ses avis.",
+      "card": {
+        "kind": "gname",
+        "mode": "suspended",
+        "extra": " · Plombier pas cher Lyon"
+      },
+      "pose": {
+        "rpose": "rest"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Pour être trouvé, passez par ce qui est permis : catégorie, services, description.",
+      "card": {
+        "kind": "steps",
+        "items": [
+          "Catégorie principale",
+          "Services",
+          "Description"
+        ],
+        "sticker": "Permis",
+        "color": "#059669"
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "happy",
+      "text": "Votre fiche est-elle conforme ? L'audit est gratuit : lien en bio.",
+      "card": {
+        "kind": "cta",
+        "title": "Audit gratuit",
+        "label": "Lien en bio ↗"
+      },
+      "pose": {
+        "rpose": "wave"
+      }
+    }
+  ]
+}

@@ -155,7 +155,7 @@ window.render=function(f){
     const kin=ease((t-a)/0.3),kout=t>b?ease((t-b)/0.3):0,sc=SCENES[s.card.kind];
     el.style.opacity=1;
     if(sc){const lt=t-TIMES[i].start, D=(TIMES[i].end-TIMES[i].start);
-      el.style.transform='translateX('+((1-kin)*700-kout*700)+'px) scale('+(1+0.03*Math.max(0,lt)/D)+')';
+      el.style.transformOrigin='50% 100%';el.style.transform='translateX('+((1-kin)*700-kout*700)+'px) scale('+((s.hook?0.78:1)*(1+0.03*Math.max(0,lt)/D))+')';
       el.style.filter='blur('+((1-kin)+kout)*22+'px)';
       sc.anim(el,Math.max(0,lt),D,s.card)}
     else{el.style.transform='translateY('+((1-kin)*120-kout*80)+'px)'}});

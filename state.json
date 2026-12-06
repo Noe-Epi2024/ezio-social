@@ -177,5 +177,49 @@
     }
   ],
   "ready_not_published": [],
-  "approved_pending": []
+  "approved_pending": [],
+  "hook_test": [],
+  "submitted_for_review": [
+    {
+      "id": "reel-07-zone-perdue",
+      "slot": "2026-12-07T18:00 Paris",
+      "type": "reel-trial-ab",
+      "rubrique": "Le radar",
+      "sujet": "Un concurrent capte tout un quartier (zone perdue sur la grille)",
+      "specs": [
+        "shorts/2026-w50-zone-perdue-a.json",
+        "shorts/2026-w50-zone-perdue-b.json"
+      ]
+    },
+    {
+      "id": "reel-08-sources-officielles",
+      "slot": "2026-12-09T18:00 Paris",
+      "type": "reel-trial-ab",
+      "rubrique": "En coulisses",
+      "sujet": "Nos articles ne citent que des sources officielles (PR #340)",
+      "specs": [
+        "shorts/2026-w50-sources-officielles-a.json",
+        "shorts/2026-w50-sources-officielles-b.json"
+      ]
+    },
+    {
+      "id": "w50-post-jeu-fiche-modifiee",
+      "slot": "2026-12-10T12:00 Paris",
+      "type": "carousel",
+      "rubrique": "Geste SEO local",
+      "sujet": "Votre fiche Google a changé sans vous : qui peut la modifier, comment rétablir",
+      "spec": "specs/2026-w50.json"
+    },
+    {
+      "id": "reel-09-nom-de-fiche",
+      "slot": "2026-12-11T18:00 Paris",
+      "type": "reel-trial-ab",
+      "rubrique": "Geste SEO local",
+      "sujet": "Des mots-clés dans le nom de la fiche : risque de suspension",
+      "specs": [
+        "shorts/2026-w50-nom-de-fiche-a.json",
+        "shorts/2026-w50-nom-de-fiche-b.json"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,74 @@
+{
+ "week": "2026-w50",
+ "items": [
+  {
+   "id": "post-jeu-fiche-modifiee",
+   "format": "post",
+   "slides": [
+    {
+     "kind": "hook",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "01/06",
+     "title": "Votre fiche Google a *changé* sans vous ?"
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "02/06",
+     "title": "Qui peut la *modifier* ?",
+     "bullets": [
+      "Vous, et les gestionnaires que vous avez ajoutés.",
+      "N'importe quel internaute, en suggérant une modification.",
+      "Google lui-même, à partir d'autres sources."
+     ]
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "03/06",
+     "title": "Ce qu'il faut *surveiller*.",
+     "bullets": [
+      "Vos horaires.",
+      "Votre catégorie.",
+      "Votre téléphone.",
+      "Un client qui trouve un faux numéro n'appelle pas deux fois."
+     ]
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "04/06",
+     "title": "Comment *rétablir* la bonne version.",
+     "bullets": [
+      "Ouvrez votre fiche depuis votre compte gestionnaire.",
+      "Repérez les modifications signalées par Google.",
+      "Remettez la bonne information, puis enregistrez.",
+      "Refaites le tour une fois par mois."
+     ]
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "05/06",
+     "title": "Dans EZIO : la *garde* de fiche.",
+     "bullets": [
+      "Elle vous prévient quand Google modifie votre fiche sans vous : horaires, catégorie, téléphone.",
+      "L'alerte se règle dans Réglages › Notifications."
+     ]
+    },
+    {
+     "kind": "cta",
+     "page": "06/06",
+     "eyebrow": "Votre tour",
+     "title": "Votre fiche dit *vrai* ?",
+     "body": "Audit gratuit de votre fiche Google, point par point."
+    }
+   ]
+  }
+ ]
+}

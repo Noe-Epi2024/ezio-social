@@ -1,0 +1,98 @@
+{
+  "id": "short-08-sources-officielles-a",
+  "rubrique": "En coulisses",
+  "eyebrow": "En coulisses",
+  "note": "Exemple illustratif",
+  "audio": null,
+  "segments": [
+    {
+      "expr": "worried",
+      "text": "Un article sur votre propre site qui renvoie vos clients chez un concurrent. Ça arrive.",
+      "card": {
+        "kind": "article-fake",
+        "promise": "Voir les tarifs sur un comparateur ↗",
+        "stamp": "Retiré"
+      },
+      "pose": {
+        "rpose": "rest"
+      },
+      "noScout": true,
+      "hook": "Votre article envoie vos clients *ailleurs*."
+    },
+    {
+      "expr": "explain",
+      "text": "Cette semaine, nos articles ont changé de règle : ils ne citent que des sources officielles.",
+      "card": {
+        "kind": "steps",
+        "items": [
+          "Administrations",
+          "Organismes publics",
+          "Universités"
+        ],
+        "sticker": "Sources officielles"
+      },
+      "pose": {
+        "rpose": "point"
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Les comparateurs, les médias et les concurrents sont écartés dès la recherche.",
+      "card": {
+        "kind": "big",
+        "value": "Comparateurs",
+        "color": "#f87171",
+        "caption": "écartés dès la recherche",
+        "cross": true,
+        "size": 120
+      },
+      "pose": {
+        "count": 1
+      }
+    },
+    {
+      "expr": "explain",
+      "text": "Juste avant l'enregistrement, tout lien vers un tiers est retiré. Le texte, lui, reste.",
+      "card": {
+        "kind": "big",
+        "value": "Lien retiré",
+        "color": "#fbbf24",
+        "caption": "le texte reste",
+        "sticker": "Dernier contrôle",
+        "size": 190
+      },
+      "pose": {
+        "count": 2
+      }
+    },
+    {
+      "expr": "happy",
+      "text": "Vos liens à vous sont gardés : votre site, votre page contact, votre téléphone.",
+      "card": {
+        "kind": "steps",
+        "items": [
+          "Votre site",
+          "Votre page contact",
+          "Votre téléphone"
+        ],
+        "sticker": "Gardés",
+        "color": "#059669"
+      },
+      "pose": {
+        "count": 3
+      }
+    },
+    {
+      "expr": "happy",
+      "text": "Que dit Google de votre site ? L'audit est gratuit : lien en bio.",
+      "card": {
+        "kind": "cta",
+        "title": "Audit gratuit",
+        "label": "Lien en bio ↗"
+      },
+      "pose": {
+        "rpose": "wave"
+      }
+    }
+  ]
+}

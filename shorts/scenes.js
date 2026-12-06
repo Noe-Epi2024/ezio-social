@@ -123,7 +123,7 @@ const SCENES = {
   'pack': {
     html: (c) => phone(`<div class="search">🔍 plombier près de moi</div><div class="mini">${cityMap(560, 300, 11)}<div class="mp" style="left:120px;top:120px">1</div><div class="mp" style="left:300px;top:70px">2</div><div class="mp" style="left:420px;top:190px">3</div></div>
       ${['Plomberie Morel', 'Allo Plombier 69', 'SOS Dépannage Lyon'].map((n, i) => `<div class="res"><b>${n}</b><div>${stars(5 - (i === 2 ? 1 : 0), 26)} <span class="gcount">4,${8 - i} · ${300 + i * 90} m</span></div></div>`).join('')}
-      <div class="res you"><b>${BIZ}</b><div class="gcount">absent de ces 3 résultats</div></div>`, 250, 60, 580, 900) + sticker(c.sticker, C.red, -5, 40, 30, 62),
+      <div class="res you"><b>${BIZ}</b><div class="gcount">absent de ces 3 résultats</div></div>`, 250, 60, 580, 900) + (c.sticker ? sticker(c.sticker, C.red, -5, 40, 30, 62) : ''),
     anim(el, lt) {
       q(el, '.phone').style.transform = `translateY(${(1 - spr(lt / 0.6)) * 500}px)`
       qa(el, '.res').forEach((r, i) => { const k = (lt - 0.6 - i * 0.3) / 0.4; r.style.opacity = clamp(k * 2); r.style.transform = `translateX(${(1 - eo(k)) * 200}px)` })
@@ -183,7 +183,7 @@ const SCENES = {
   },
   // un grand chiffre ou mot, avec une ligne d'explication ; c.cross barre le chiffre en fin de phrase
   'big': {
-    html: (c) => `<div class="bigv" style="color:${c.color || C.indigoL}">${c.value}<div class="bigx"></div></div><div class="bigc">${c.caption || ''}</div>${c.sticker ? sticker(c.sticker, c.stickerColor || C.brand, -5, 60, 40, 60) : ''}`,
+    html: (c) => `<div class="bigv" style="color:${c.color || C.indigoL}${c.size ? `;font-size:${c.size}px` : ''}">${c.value}<div class="bigx"></div></div><div class="bigc">${c.caption || ''}</div>${c.sticker ? sticker(c.sticker, c.stickerColor || C.brand, -5, 60, 40, 60) : ''}`,
     anim(el, lt, D, c) {
       pop(q(el, '.bigv'), lt / 0.7, 0.3)
       const cap = q(el, '.bigc'); cap.style.opacity = clamp((lt - 0.6) / 0.4); cap.style.transform = `translateY(${(1 - eo((lt - 0.6) / 0.5)) * 40}px)`
@@ -230,9 +230,28 @@ const SCENES = {
       const b = q(el, '.ctab'), k = (lt - 0.8) / 0.6; b.style.opacity = clamp(k * 3); b.style.transform = `translateX(-50%) scale(${(0.6 + 0.4 * spr(k)) * (1 + 0.04 * Math.sin(lt * 6))})`
     }
   },
+  // le nom de la fiche : c.extra (mots-clés ajoutés) s'écrit en rouge ; c.mode 'suspended' grise la fiche sous un bandeau
+  'gname': {
+    html: (c) => `<div class="gncard${c.mode === 'suspended' ? ' susp' : ''}"><div class="gnh">Modifier le profil</div><div class="gnl">Nom de l'établissement</div>
+      <div class="gnf">${BIZ}<span class="gnx"></span><span class="cur">|</span></div><div class="gnl">Catégorie principale</div><div class="gnf2">Plombier</div>
+      ${c.mode === 'suspended' ? `<div class="gnban">⚠ Fiche suspendue</div>` : ''}</div>${c.sticker ? sticker(c.sticker, c.stickerColor || C.red, -5, 60, 10, 60) : ''}`,
+    anim(el, lt, D, c) {
+      pop(q(el, '.gncard'), 0.5 + lt / 0.6, 0.85)
+      const ex = c.extra || '', n = c.mode === 'suspended' ? ex.length : Math.round(ex.length * clamp((lt - 0.4) / Math.max(0.8, D * 0.5)))
+      q(el, '.gnx').textContent = ex.slice(0, n); q(el, '.cur').style.opacity = n < ex.length && Math.floor(lt * 3) % 2 ? 1 : 0
+      const b = q(el, '.gnban'); if (b) { const k = (lt - 0.3) / 0.5; b.style.opacity = clamp(k * 3); b.style.transform = `rotate(-4deg) scale(${0.6 + 0.4 * spr(k)})` }
+      pop(q(el, '.stk'), (lt - (c.mode === 'suspended' ? 0.8 : D * 0.55)) / 0.6)
+    }
+  },
 }
 
 const SCENE_CSS = `
+.gncard{position:absolute;left:90px;right:90px;top:330px;background:#f8fafc;color:#0f172a;border-radius:34px;padding:40px 44px 48px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Geist}
+.gnh{font-size:40px;font-weight:700;margin-bottom:24px}.gnl{font-size:26px;color:#64748b;margin:18px 0 8px}
+.gnf{font-size:40px;font-weight:600;border:3px solid #6366f1;border-radius:16px;padding:18px 22px;line-height:1.25}.gnx{color:#dc2626}
+.gnf2{font-size:36px;border:2px solid #cbd5e1;border-radius:16px;padding:16px 22px;color:#334155}
+.gncard.susp{filter:none}.gncard.susp .gnf,.gncard.susp .gnf2,.gncard.susp .gnh,.gncard.susp .gnl{opacity:.35}
+.gnban{position:absolute;left:40px;right:40px;top:150px;background:#dc2626;color:#fff;font-size:60px;font-weight:800;text-align:center;padding:28px 0;border-radius:22px;box-shadow:0 20px 60px rgba(220,38,38,.5)}
 #stage{position:absolute;left:0;top:170px;width:1080px;height:980px}
 .scene{position:absolute;inset:0;will-change:transform,opacity,filter}
 .stk{position:absolute;z-index:5;color:#fff;font-weight:800;letter-spacing:-.02em;padding:14px 30px;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.55);white-space:nowrap;text-transform:uppercase;font-family:Geist}
