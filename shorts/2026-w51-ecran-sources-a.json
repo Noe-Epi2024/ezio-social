@@ -47,7 +47,7 @@
       ]
     },
     {
-      "text": "Administrations, organismes publics, universités. Les comparateurs et les concurrents sont écartés dès la recherche.",
+      "text": "Un : administrations, organismes publics, universités. Les comparateurs et les concurrents sont écartés dès la recherche.",
       "shot": "s08-article-apres",
       "cam": [
         {
@@ -66,10 +66,11 @@
         "color": "green",
         "label": "Source officielle",
         "at": 0.45
-      }
+      },
+      "step": 1
     },
     {
-      "text": "Juste avant l'enregistrement, tout lien vers un tiers est retiré. Le texte, lui, reste.",
+      "text": "Deux : juste avant l'enregistrement, tout lien vers un tiers est retiré. Le texte, lui, reste.",
       "shot": "s08-article-apres",
       "cam": [
         {
@@ -83,10 +84,11 @@
         "color": "indigo",
         "label": "Lien retiré, texte gardé",
         "at": 0.2
-      }
+      },
+      "step": 2
     },
     {
-      "text": "Vos liens à vous sont gardés : votre site, votre page contact, votre téléphone.",
+      "text": "Trois : vos liens à vous sont gardés : votre site, votre page contact, votre téléphone.",
       "shot": "s08-article-apres",
       "cam": [
         {
@@ -100,11 +102,18 @@
         "color": "green",
         "label": "Gardé",
         "at": 0.3
-      }
+      },
+      "step": 3
     },
     {
       "text": "Que dit Google de votre site ? L'audit est gratuit : lien en bio.",
       "shot": "@cta"
     }
+  ],
+  "steps": 3,
+  "keywords": [
+    "officielles",
+    "retiré",
+    "gardés"
   ]
 }

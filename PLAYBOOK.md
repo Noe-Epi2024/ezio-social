@@ -49,6 +49,18 @@ Demande de Noé : des vidéos plus réelles, moins artificielles. Direction choi
 - `shorts/render-screen.mjs <spec> [voix] [--preview] [--cuts] [--words]` : défilement, zoom, encadré (`mark`), toucher (`tap`), accroche en encadré blanc dès la première image, sous-titres façon Instagram, carte de fin « Audit gratuit ». Même voix et mêmes options que `render-short.mjs`.
 - Limite : la page Positions locales (la carte) a besoin de Google Maps, inaccessible depuis le bac à sable. Pour la rubrique Le radar, il faut des captures fournies par Noé (ou l'accès à Google Maps et une clé).
 
+## Analyse des Reels SEO du 12/12/2026 (doc « Reels SEO GEO AEO — analyse et playbook EZIO »)
+
+Relevé de Noé sur 117 publications et 10 Reels examinés (lien : https://claude.ai/artifact/QJJtDghSrE7ApkdHyazM7r). Ce qui en est **adopté pour la production** :
+
+- Promesse écrite à l'écran dès la première image, compréhensible sans le son ; preuve filmée (l'outil, une vraie réponse, une vraie carte) ; un visuel neuf à chaque idée ; sous-titres mot à mot avec le mot clé surligné (`keywords` dans `render-screen.mjs`).
+- **Compteur visible** (« 2/5 ») : champ `steps` de la spec et `step` par segment.
+- Durée de référence : 40 à 53 s chez les Reels relevés (et non 20 à 35 s), à condition de changer de visuel à chaque idée.
+- Écrire pour l'envoi en message privé (partages ≈ likes chez les meilleurs).
+- À ne pas copier : garanties de rang, llms.txt présenté comme recette, pages en masse.
+
+**En attente d'une décision de Noé** (le doc et ce playbook divergent) : appel à l'action « commentez MOT-CLÉ » avec message privé automatique (contraire à la règle non négociable 5 tant qu'elle n'est pas révisée) ; tutoiement du doc contre vouvoiement (règle 6) ; écran partagé avec un visage (exclu, décision du 05/12) ; nom du compte (@ezioseo dans le doc, @ezio.seo ici).
+
 ## Les 5 rubriques (rotation)
 
 | Rubrique | Eyebrow | Thème | Contenu type |

@@ -1,9 +1,10 @@
 // Reel « écran » : de vraies captures d'EZIO (shorts/capture-screens.mjs), filmées comme un enregistrement
 // d'écran — défilement, zoom sur ce qui compte, toucher, encadré — sous une voix de synthèse. Pas de mascotte.
 // Usage : node shorts/render-screen.mjs shorts/<spec>.json [voix.wav] [--preview] [--cuts t1,t2,…] [--words mots.json] [--music piste]
-// Spec : { id, note, segments: [{ text, say?, hook?, shot, cam: [{ at, focus | y, zoom }], mark?, tap? }] }
+// Spec : { id, note, steps?, keywords?, segments: [{ text, say?, hook?, shot, cam: [{ at, focus | y, zoom }], mark?, tap? }] }
 //   shot  : nom d'une prise de shorts/screens/ (PNG + JSON de rectangles), ou "@cta" pour la carte de fin ;
 //   cam   : images clés de la caméra, at = fraction de la phrase (0 → 1) ; focus = rectangle nommé à centrer, y = haut de la vue ;
+//   step  : n° d'étape affiché en compteur « n/steps » ; keywords : mots surlignés en jaune dans les sous-titres (le mot-clé à commenter) ;
 //   mark  : { rect, color: "red"|"green"|"indigo", label?, strike?, at } encadre un élément ; tap : { rect, at } touche du doigt.
 // Sortie : out/shorts/<id>.mp4 (1080×1920, 30 i/s, H.264 + AAC) et <id>-cover.jpg.
 import { chromium } from 'playwright-core'
@@ -116,11 +117,15 @@ html,body{margin:0;background:#000}
 .cta img{height:150px;margin-bottom:70px}.cta h1{font-size:120px;margin:0;letter-spacing:-.04em}
 .cta p{font-family:'Geist Mono';font-size:44px;margin:40px 0 0;background:#fff;color:#0a0a0b;padding:22px 46px;border-radius:999px}
 .bar{position:absolute;left:0;top:0;height:8px;background:#6366f1;z-index:10}
+.steps{position:absolute;left:50%;top:200px;transform:translateX(-50%);z-index:9;display:flex;align-items:center;gap:14px;background:rgba(0,0,0,.8);padding:16px 26px;border-radius:999px}
+.steps i{display:block;width:70px;height:14px;border-radius:7px;background:rgba(255,255,255,.25)}.steps i.on{background:#fde047}
+.steps b{font-family:'Geist Mono';font-weight:700;font-size:40px;color:#fff;margin-left:8px}
+.cap b{color:#fde047}
 </style></head><body><div id="s"><div id="layers"></div>
 <div class="shade" id="shade"></div><div class="hook" id="hook"></div><div class="cap" id="cap"></div>
-<div class="note">${esc(spec.note || '')}</div><div class="bar" id="bar"></div></div>
+<div class="steps" id="steps"></div><div class="note">${esc(spec.note || '')}</div><div class="bar" id="bar"></div></div>
 <script>
-const SEG=${JSON.stringify(spec.segments)}, TIMES=${JSON.stringify(times)}, SHOTS=${JSON.stringify(SHOTS)}, WORDS=${JSON.stringify(words)}, FPS=${FPS}, DUR=${duration}, W=${W}, H=${H}, LOGO='${A('lockup-white.svg')}';
+const SEG=${JSON.stringify(spec.segments)}, NSTEPS=${spec.steps || 0}, KEYS=${JSON.stringify((spec.keywords || []).map((k) => k.toLowerCase()))}, TIMES=${JSON.stringify(times)}, SHOTS=${JSON.stringify(SHOTS)}, WORDS=${JSON.stringify(words)}, FPS=${FPS}, DUR=${duration}, W=${W}, H=${H}, LOGO='${A('lockup-white.svg')}';
 const $=(i)=>document.getElementById(i), cl=(x)=>Math.min(1,Math.max(0,x)), ease=(x)=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}, eo=(x)=>1-Math.pow(1-cl(x),3);
 const COL={red:'#ef4444',green:'#22c55e',indigo:'#6366f1',amber:'#f59e0b'};
 // une couche par segment
@@ -168,7 +173,11 @@ window.render=function(f){
   // sous-titres (pas pendant l'accroche écrite, pour ne pas doubler le texte)
   const showCap=!(si===0&&s0.hook)&&SEG[si].shot!=='@cta'&&t>=TIMES[si].start-0.1&&t<=TIMES[si].end+0.4;
   if(showCap){const groups=CAP[si];let gi=0;for(let k=0;k<groups.length;k++)if(t>=groups[k][0].t-0.05)gi=k;
-    $('cap').innerHTML='<span>'+groups[gi].map(x=>t>=x.t&&t<x.t+0.3?'<i>'+x.w+'</i>':x.w).join(' ')+'</span>'}else $('cap').innerHTML='';
+    const kw=(w)=>KEYS.includes(w.toLowerCase().replace(/[^\\p{L}\\p{N}]/gu,''));
+    $('cap').innerHTML='<span>'+groups[gi].map(x=>kw(x.w)?'<b>'+x.w+'</b>':t>=x.t&&t<x.t+0.3?'<i>'+x.w+'</i>':x.w).join(' ')+'</span>'}else $('cap').innerHTML='';
+  // compteur visible (« 2/5 ») : le spectateur voit ce qu'il lui reste à obtenir
+  const st=SEG[si].step, sp=$('steps');
+  if(NSTEPS&&st){sp.style.display='flex';sp.innerHTML=Array.from({length:NSTEPS},(_,k)=>'<i class="'+(k<st?'on':'')+'"></i>').join('')+'<b>'+st+'/'+NSTEPS+'</b>'}else sp.style.display='none';
 };
 </script></body></html>`
 
