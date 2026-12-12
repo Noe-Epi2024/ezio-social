@@ -8,8 +8,8 @@ Ce fichier est la source de vérité des tâches hebdomadaires. Le compte est **
 2. **Pas de chiffre inventé.** Toute grille, tout chiffre qui n'est pas une mesure réelle porte « Exemple illustratif » dans le visuel (champ `note`) et « entreprise fictive / données fictives » dans la légende. Aucun nom de client sans accord écrit.
 3. **Neutralité fournisseur.** On ne nomme jamais de fournisseur d'IA pour désigner ce qui fait tourner EZIO (« l'IA », « le moteur »). Exception : les assistants **mesurés** (ChatGPT, Gemini, Perplexity) dans la rubrique Visibilité IA, parce qu'ils sont le média du client.
 4. **5 hashtags maximum** par post, en fin de légende.
-5. **Pas d'automatisation interdite par Instagram** : aucun follow, like ou DM automatisé. La croissance vient du contenu, de la régularité et des réponses aux commentaires (toujours validées).
-6. **Vouvoiement**, ton direct et concret, aucune promesse de résultat en jours.
+5. **Pas d'automatisation interdite par Instagram** : aucun follow, aucun like, aucun message privé à froid. **Seule exception (décidée par Noé le 12/12/2026)** : la réponse privée automatique à une personne qui a commenté le mot-clé d'un Reel, via l'API officielle de Meta (Private Replies : un message par commentaire, sous 7 jours), par un outil que Noé met en place et dont il valide le texte. Les réponses publiques aux commentaires restent validées une par une.
+6. **Vouvoiement** dans les carrousels et le reste du compte ; **tutoiement dans les Reels** (vidéo et légende), décidé par Noé le 12/12/2026, comme les Reels qui marchent dans la niche. Ton direct et concret, aucune promesse de résultat en jours.
 
 ## Rythme hebdomadaire (heures de Paris)
 
@@ -59,7 +59,12 @@ Relevé de Noé sur 117 publications et 10 Reels examinés (lien : https://claud
 - Écrire pour l'envoi en message privé (partages ≈ likes chez les meilleurs).
 - À ne pas copier : garanties de rang, llms.txt présenté comme recette, pages en masse.
 
-**En attente d'une décision de Noé** (le doc et ce playbook divergent) : appel à l'action « commentez MOT-CLÉ » avec message privé automatique (contraire à la règle non négociable 5 tant qu'elle n'est pas révisée) ; tutoiement du doc contre vouvoiement (règle 6) ; écran partagé avec un visage (exclu, décision du 05/12) ; nom du compte (@ezioseo dans le doc, @ezio.seo ici).
+**Décidé par Noé le 12/12/2026 :**
+- Appel à l'action des Reels : « Commente MOT-CLÉ » (AUDIT, CHECK, EZIO selon le format), suivi d'une réponse privée automatique par l'API officielle (règle 5 révisée). Tant que l'outil n'est pas en place, Noé répond à la main ; le lien en bio reste la page d'audit.
+- Tutoiement dans les Reels (règle 6 révisée).
+- On commence par le **Format 1 du doc : le test ChatGPT** (« J'ai demandé le meilleur [métier] de [ville] à ChatGPT »), trois accroches la première semaine. Il faut une capture datée d'une vraie réponse de ChatGPT, fournie par Noé (pas d'accès depuis le bac à sable), et un commerce qui accepte d'être montré, ou nicobat masqué. Rubrique Visibilité IA : l'assistant mesuré peut être nommé (règle 3).
+- Toujours sans visage ni voix de Noé : les plans « visage » des Reels relevés sont remplacés par l'écran (format « écran »).
+- Le compte est @ezio.seo (le doc écrit @ezioseo).
 
 ## Les 5 rubriques (rotation)
 
