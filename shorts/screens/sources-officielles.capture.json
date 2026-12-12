@@ -25,7 +25,9 @@
     "officiel": "a[href*='service-public']",
     "texte": "#cmpt",
     "contact": "a[href*='contact']",
-    "corps": "h2:has-text('Une obligation') >> xpath=.."
+    "corps": "h2:has-text('Une obligation') >> xpath=..",
+    "p_officiel": "a[href*='service-public'] >> xpath=ancestor::p[1]",
+    "p_contact": "a[href*='contact'] >> xpath=ancestor::p[1]"
    }
   },
   {
@@ -37,6 +39,49 @@
     "carte": "h3:has-text('Entretien annuel') >> xpath=ancestor::*[contains(@class,'rounded')][1]",
     "titre_carte": "h3:has-text('Entretien annuel')"
    }
+  },
+  {
+   "name": "s08-article-avant-light",
+   "path": "/plomberie-durand/plomberie-durand/articles/00000000-5eed-4000-8000-000000000005",
+   "height": 3600,
+   "eval": [
+    "(() => { const a = document.querySelector('a[href*=\"service-public\"]'); const p = a.closest('p'); p.innerHTML = 'Pour comparer les prix avant de vous décider, consultez <a href=\"#\" id=\"cmp\">un comparateur de tarifs en ligne</a>.' })()"
+   ],
+   "rects": {
+    "lien": "#cmp",
+    "paragraphe": "#cmp >> xpath=..",
+    "titre": "h1",
+    "corps": "h2:has-text('Une obligation') >> xpath=.."
+   },
+   "scheme": "light"
+  },
+  {
+   "name": "s08-article-apres-light",
+   "path": "/plomberie-durand/plomberie-durand/articles/00000000-5eed-4000-8000-000000000005",
+   "height": 3600,
+   "eval": [
+    "(() => { const a = document.querySelector('a[href*=\"service-public\"]'); const p = a.closest('p'); const q = document.createElement('p'); q.id = 'cmpt'; q.textContent = 'Pour comparer les prix avant de vous décider, consultez un comparateur de tarifs en ligne.'; p.after(q) })()"
+   ],
+   "rects": {
+    "officiel": "a[href*='service-public']",
+    "texte": "#cmpt",
+    "contact": "a[href*='contact']",
+    "corps": "h2:has-text('Une obligation') >> xpath=..",
+    "p_officiel": "a[href*='service-public'] >> xpath=ancestor::p[1]",
+    "p_contact": "a[href*='contact'] >> xpath=ancestor::p[1]"
+   },
+   "scheme": "light"
+  },
+  {
+   "name": "s08-articles-light",
+   "path": "/plomberie-durand/plomberie-durand/articles",
+   "height": 3000,
+   "rects": {
+    "generer": "button:has-text('Générer')",
+    "carte": "h3:has-text('Entretien annuel') >> xpath=ancestor::*[contains(@class,'rounded')][1]",
+    "titre_carte": "h3:has-text('Entretien annuel')"
+   },
+   "scheme": "light"
   }
  ]
 }

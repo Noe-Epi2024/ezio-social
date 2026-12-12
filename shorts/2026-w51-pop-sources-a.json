@@ -1,0 +1,67 @@
+{
+  "id": "short-pop-sources-a",
+  "note": "Démo · entreprise fictive",
+  "steps": 3,
+  "segments": [
+    {
+      "text": "Ton propre site envoie tes clients chez un comparateur.",
+      "headline": "Ton site envoie tes clients *ailleurs*",
+      "bg": "coral",
+      "emoji": "😱",
+      "tone": "red",
+      "shot": "s08-article-avant-light",
+      "focus": "lien",
+      "loupe": "paragraphe"
+    },
+    {
+      "text": "Chez EZIO, c'est fini.",
+      "say": "Chez Ézio, c'est fini.",
+      "headline": "Chez EZIO, *c'est fini*",
+      "bg": "sky",
+      "emoji": "🛑",
+      "tone": "indigo",
+      "shot": "s08-articles-light",
+      "focus": "titre_carte"
+    },
+    {
+      "text": "Un : on ne cite que des sources officielles.",
+      "headline": "Que des sources *officielles*",
+      "bg": "lime",
+      "emoji": "🏛️",
+      "tone": "green",
+      "shot": "s08-article-apres-light",
+      "focus": "officiel",
+      "step": 1,
+      "loupe": "p_officiel"
+    },
+    {
+      "text": "Deux : les liens vers un concurrent sont retirés. Le texte reste.",
+      "headline": "Liens vers un concurrent ? *Retirés*",
+      "bg": "yellow",
+      "emoji": "✂️",
+      "tone": "indigo",
+      "shot": "s08-article-apres-light",
+      "focus": "texte",
+      "step": 2
+    },
+    {
+      "text": "Trois : tes liens à toi restent.",
+      "headline": "Tes liens à toi *restent*",
+      "bg": "violet",
+      "emoji": "✅",
+      "tone": "green",
+      "shot": "s08-article-apres-light",
+      "focus": "contact",
+      "step": 3,
+      "loupe": "p_contact"
+    },
+    {
+      "text": "Commente AUDIT : je teste ton site.",
+      "headline": "Commente *AUDIT*",
+      "bg": "orange",
+      "shot": "@cta",
+      "type": "AUDIT",
+      "sub": "et je teste ton site 👇"
+    }
+  ]
+}
