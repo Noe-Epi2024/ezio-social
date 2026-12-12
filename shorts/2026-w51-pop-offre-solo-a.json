@@ -1,0 +1,21 @@
+{
+  "id": "short-pop-offre-solo-a",
+  "note": "Démo · entreprise et chiffres fictifs",
+  "steps": 4,
+  "segments": [
+    { "text": "Pas le temps de t'occuper de Google ? Voilà ce qu'EZIO fait à ta place, chaque mois.", "say": "Pas le temps de t'occuper de Google ? Voilà ce qu'Ézio fait à ta place, chaque mois.",
+      "headline": "Pas le temps pour *Google* ?", "bg": "red", "emoji": "😩", "tone": "red", "shot": "solo-rapport-light", "focus": "titre", "loupe": "visibilite" },
+    { "text": "Un : dix articles par mois, écrits pour ton métier et ta ville, et publiés sur ton site.", "step": 1,
+      "headline": "*10 articles* sur ton site", "bg": "orange", "emoji": "✍️", "tone": "indigo", "shot": "solo-articles-light", "focus": "titre_carte", "loupe": "carte" },
+    { "text": "Deux : dix posts par mois sur ta fiche Google, publiés pour toi.", "step": 2,
+      "headline": "*10 posts* sur ta fiche Google", "bg": "yellow", "emoji": "📣", "tone": "indigo", "shot": "solo-posts-light", "focus": "texte_post", "loupe": "post" },
+    { "text": "Trois : tes avis clients reçoivent une réponse, dans ton ton. Jusqu'à cent par mois.", "step": 3,
+      "headline": "Tes avis ont *une réponse*", "bg": "lime", "emoji": "⭐", "shot": "@review",
+      "author": "Sophie L.", "review": "Intervention rapide pour une fuite sous l'évier, travail propre et devis respecté.",
+      "reply": "Merci Sophie ! Ravis d'avoir réglé cette fuite rapidement. À votre service pour l'entretien de votre chaudière." },
+    { "text": "Quatre : ta position sur Google Maps, mesurée chaque semaine. Si elle chute, EZIO corrige.", "say": "Quatre : ta position sur Google Maps, mesurée chaque semaine. Si elle chute, Ézio corrige.", "step": 4,
+      "headline": "Ta position *surveillée*", "bg": "green", "emoji": "📍", "tone": "green", "shot": "solo-rapport-light", "focus": "insight", "loupe": "insight" },
+    { "text": "Tout ça pour quatre-vingt-dix-neuf euros quatre-vingt-dix par mois, sans engagement. Commente AUDIT et je teste ta fiche.",
+      "headline": "Tout ça : *99,90 €/mois*", "bg": "green", "emoji": "💬", "shot": "@cta", "type": "AUDIT", "sub": "Commente AUDIT, je teste ta fiche 👇" }
+  ]
+}

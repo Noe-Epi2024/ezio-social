@@ -66,6 +66,14 @@ Relevé de Noé sur 117 publications et 10 Reels examinés (lien : https://claud
 - Toujours sans visage ni voix de Noé : les plans « visage » des Reels relevés sont remplacés par l'écran (format « écran »).
 - Le compte est @ezio.seo (le doc écrit @ezioseo).
 
+## Règle de sujet (Noé, 13/12/2026) : chaque Reel vend un service
+
+Un Reel qui explique une règle interne ou un détail technique (« nos articles ne citent que des sources officielles ») ne dit pas au prospect ce qu'il gagne : il passe. Chaque Reel répond à **« qu'est-ce qu'EZIO fait pour moi, et pourquoi ça vaut le prix ? »** :
+- un bénéfice client concret et quantifié par le forfait (Solo, 99,90 €/mois : 10 articles, 10 posts Google, jusqu'à 100 réponses aux avis, la grille de positions chaque semaine, la correction automatique d'une chute — chiffres de `STRIPE_PLANS`, jamais inventés) ;
+- montré sur le vrai produit (format « pop », `shorts/render-pop.mjs`), du rouge (le problème du commerçant) au vert (c'est réglé) ;
+- et un appel à l'action qui mène à l'audit (« Commente AUDIT »).
+Les sujets « coulisses » ne passent en Reel que s'ils se traduisent en bénéfice client ; sinon, carrousel ou rien.
+
 ## Les 5 rubriques (rotation)
 
 | Rubrique | Eyebrow | Thème | Contenu type |

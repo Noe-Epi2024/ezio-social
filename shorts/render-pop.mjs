@@ -117,6 +117,14 @@ html,body{margin:0;background:#000}
 .cta .lbl{font-weight:600;font-size:40px;color:#64748b}.cta .inp{margin-top:22px;font-weight:800;font-size:110px;letter-spacing:-.03em;color:#0b0b12}
 .cta .inp i{font-style:normal;color:#4f46e5}.cta .sub{position:absolute;left:80px;right:80px;top:1240px;text-align:center;font-weight:800;font-size:64px;color:#0b0b12;z-index:3}
 .cta .logo{position:absolute;left:50%;top:1500px;transform:translateX(-50%);height:110px;z-index:3}
+.rv{position:absolute;left:44px;right:44px;background:#fff;border-radius:22px;padding:30px 32px;box-shadow:0 2px 0 #e5e7eb;border:2px solid #eef0f3;font-family:Geist}
+.rvh{display:flex;gap:18px;align-items:center}.rva{width:64px;height:64px;border-radius:50%;background:#f59e0b;color:#fff;font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center}
+.rvn{font-weight:700;font-size:32px;color:#111827}.rvd{font-size:24px;color:#6b7280}.rvs{font-size:38px;color:#fbbc04;margin:14px 0 6px;letter-spacing:3px}
+.rvt{font-size:31px;line-height:1.4;color:#1f2937}.rpl{margin-top:22px;background:#f1f5f9;border-radius:18px;padding:22px 24px}
+.rplh{font-weight:700;font-size:26px;color:#334155;display:flex;gap:10px;align-items:center}.rplh b{background:#4f46e5;color:#fff;font-size:20px;padding:4px 12px;border-radius:999px}
+.rplt{margin-top:10px;font-size:30px;line-height:1.4;color:#1f2937;min-height:84px}
+.gbar{position:absolute;left:0;right:0;top:0;height:150px;background:#fff;border-bottom:2px solid #eef0f3;padding:56px 44px 0;box-sizing:border-box;font-family:Geist}
+.gbar .n{font-weight:800;font-size:38px;color:#111827}.gbar .r{font-size:26px;color:#6b7280;margin-top:4px}.gbar .r i{font-style:normal;color:#fbbc04}
 .bar{position:absolute;left:0;top:0;height:10px;background:#0b0b12;z-index:10}
 </style></head><body><div id="s"><div id="segs"></div><div class="note">${esc(spec.note || '')}</div><div class="bar" id="bar"></div></div>
 <script>
@@ -130,6 +138,10 @@ const words=(h)=>h.replace(/&/g,'&amp;').replace(/</g,'&lt;').split(/(\\*[^*]+\\
 $('segs').innerHTML=SEG.map((s,i)=>{const b=BG[s.bg||'yellow'];
   const blobs='<div class="blob" style="width:900px;height:900px;left:-300px;top:-200px;background:'+b[1]+'"></div><div class="blob" style="width:700px;height:700px;right:-260px;bottom:-120px;background:'+b[1]+'"></div>';
   if(s.shot==='@cta')return '<div class="seg cta" id="G'+i+'">'+blobs+'<div class="head">'+words(s.headline)+'</div><div class="box"><div class="lbl">Ajouter un commentaire…</div><div class="inp"><i></i><b class="cur">|</b></div></div><div class="sub">'+(s.sub||'')+'</div>'+(s.emoji?'<div class="emo">'+s.emoji+'</div>':'')+'<img class="logo" src="'+LOGO+'" style="filter:invert(1)"></div>';
+  if(s.shot==='@review')return '<div class="seg" id="G'+i+'">'+blobs+'<div class="head">'+words(s.headline)+'</div>'+(s.step&&NSTEPS?'<div class="step">'+s.step+'/'+NSTEPS+'</div>':'')
+   +'<div class="phone"><div class="scr" style="background:#f6f7f9"><div class="gbar"><div class="n">'+(s.biz||'Plomberie Durand')+'</div><div class="r">4,8 <i>★★★★★</i> · Avis Google</div></div>'
+   +'<div class="rv" style="top:190px"><div class="rvh"><div class="rva">'+(s.author||'S')[0]+'</div><div><div class="rvn">'+(s.author||'Sophie L.')+'</div><div class="rvd">il y a 2 heures</div></div></div><div class="rvs">★★★★★</div><div class="rvt">'+s.review+'</div>'
+   +'<div class="rpl"><div class="rplh">Réponse du propriétaire <b>EZIO</b></div><div class="rplt"><span class="done"></span><span class="cur">|</span></div></div></div></div></div>'+(s.emoji?'<div class="emo">'+s.emoji+'</div>'+Array.from({length:8},()=>'<div class="burst"></div>').join(''):'')+'</div>';
   const S=SHOTS[s.shot];
   return '<div class="seg" id="G'+i+'">'+blobs+'<div class="head">'+words(s.headline)+'</div>'+(s.step&&NSTEPS?'<div class="step">'+s.step+'/'+NSTEPS+'</div>':'')
    +'<div class="phone"><div class="scr"><img src="'+S.src+'"><div class="ring"></div></div></div>'
@@ -149,6 +161,11 @@ window.render=function(f){
     if(s.shot==='@cta'){const word=(s.type||'AUDIT'),n=Math.round(word.length*cl((lt-0.5)/0.8));G.querySelector('.inp i').textContent=word.slice(0,n);
       G.querySelector('.cur').style.opacity=Math.floor(t*3)%2;const bx=G.querySelector('.box');bx.style.transform='scale('+spr((lt-0.15)/0.5)+') rotate(-2deg)';
       G.querySelector('.sub').style.opacity=cl((lt-1.2)/0.3);const ce=G.querySelector('.emo');if(ce){const ek=spr((lt-0.35)/0.45);Object.assign(ce.style,{left:'760px',top:(660+Math.sin(t*3)*10)+'px',opacity:cl(ek*3),transform:'scale('+ek+') rotate('+(10+Math.sin(t*2.6)*7)+'deg)'})}return}
+    if(s.shot==='@review'){const ph=G.querySelector('.phone'),k=i===0?1:spr(lt/0.5);ph.style.transform='translateY('+(1-k)*500+'px) rotate('+(-3+Math.sin(t*0.9)*0.8)+'deg)';
+      const full=s.reply||'',n=Math.round(full.length*cl((lt-0.7)/Math.max(0.8,D*0.7)));G.querySelector('.done').textContent=full.slice(0,n);G.querySelector('.cur').style.opacity=n<full.length&&Math.floor(t*3)%2?1:0;
+      const e=G.querySelector('.emo');if(e){const ek=i===0?1:spr((lt-0.4)/0.45),ex=W-250,ey=640;e.style.left=ex+'px';e.style.top=(ey+Math.sin(t*3)*10)+'px';e.style.transform='scale('+ek+') rotate('+((1-ek)*-60-8+Math.sin(t*2.6)*7)+'deg)';e.style.opacity=cl(ek*3);
+        const bk=cl((lt-0.4)/0.5);G.querySelectorAll('.burst').forEach((b,j)=>{Object.assign(b.style,{left:(ex+95-4)+'px',top:(ey+95-150)+'px',opacity:i===0?0:(bk>0&&bk<1?1-bk:0),transform:'rotate('+(j*45)+'deg) translateY('+(-40*eo(bk))+'px) scaleY('+(1-bk)+')'})})}
+      return}
     const S=SHOTS[s.shot], r=S.rects[s.focus];
     // téléphone : l'écran est calé pour que l'élément visé tombe au tiers haut ; il monte en ressort
     const sy=Math.max(0,Math.min(S.height-1500/SC,(r[1]+r[3]/2)-330/SC)), drift=Math.min(60,lt*12);
@@ -157,7 +174,7 @@ window.render=function(f){
     const img=ph.querySelector('img');img.style.transform='translate(0px,'+(-(sy+drift)*SC)+'px) scale('+SC+')';
     const ring=ph.querySelector('.ring'),pad=14;Object.assign(ring.style,{left:(r[0]-pad)*SC+'px',top:(r[1]-pad-sy-drift)*SC+'px',width:(r[2]+2*pad)*SC+'px',height:(r[3]+2*pad)*SC+'px',borderColor:TONE[s.tone||'indigo']});
     // loupe : l'élément agrandi, posé sur le téléphone, avec son émoji
-    const q=S.rects[s.loupe||s.focus]||r,L=G.querySelector('.loupe'),lz=Math.min(1.7,800/(q[2]+60)),lh=Math.max(200,(q[3]+44)*lz),lk=i===0?1:spr((lt-0.25)/0.45);
+    const q=S.rects[s.loupe||s.focus]||r,L=G.querySelector('.loupe'),lz=Math.min(1.7,800/(q[2]+60),560/(q[3]+44)),lh=Math.max(200,(q[3]+44)*lz),lk=i===0?1:spr((lt-0.25)/0.45);
     const ly=Math.min(H-lh-160,Math.max(640,PH.y+18+(r[1]-sy-drift)*SC+r[3]*SC+70));
     Object.assign(L.style,{top:ly+'px',height:lh+'px',transform:'translateY('+Math.sin(t*2.2)*7+'px) scale('+lk+') rotate('+(-2.5+4*(1-lk))+'deg)',opacity:cl(lk*3)});
     const ox=447-(q[0]+q[2]/2)*lz, oy=lh/2-(q[1]+q[3]/2)*lz; L.querySelector('img').style.transform='translate('+ox+'px,'+oy+'px) scale('+lz+')';

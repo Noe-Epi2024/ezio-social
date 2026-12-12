@@ -26,7 +26,7 @@ for (const shot of cfg.shots) {
   const ctx = await browser.newContext({ viewport: { width: VW, height: shot.height || 3200 }, deviceScaleFactor: DSF, locale: 'fr-FR', colorScheme: shot.scheme || 'dark', ...(STATE ? { storageState: STATE } : {}) })
   await ctx.addInitScript((c) => { const add = () => { const s = document.createElement('style'); s.textContent = c; document.head.appendChild(s) }; document.head ? add() : document.addEventListener('DOMContentLoaded', add) }, CSS)
   const page = await ctx.newPage()
-  await page.goto(BASE + shot.path, { waitUntil: 'networkidle', timeout: 90000 })
+  await page.goto(/^(file|https?):/.test(shot.path) ? shot.path : BASE + shot.path, { waitUntil: 'networkidle', timeout: 90000 })
   await page.waitForTimeout(shot.wait || 2500)
   for (const js of shot.eval || []) await page.evaluate(js)
   const rects = {}
