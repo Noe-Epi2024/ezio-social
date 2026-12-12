@@ -1,0 +1,70 @@
+{
+  "id": "short-pop-employe-a",
+  "note": "Démo · entreprise et chiffres fictifs",
+  "steps": 4,
+  "segments": [
+    {
+      "text": "Ton employé Google, pour trois euros trente-trois par jour.",
+      "headline": "Ton employé Google à *3,33 €/jour*",
+      "bg": "red",
+      "emoji": "🤖",
+      "tone": "red",
+      "shot": "solo-rapport-light",
+      "focus": "titre",
+      "loupe": "visibilite"
+    },
+    {
+      "text": "Un : il écrit tes articles, sur ton métier et ta ville.",
+      "step": 1,
+      "headline": "Il *écrit* tes articles",
+      "bg": "orange",
+      "emoji": "✍️",
+      "tone": "indigo",
+      "shot": "solo-articles-light",
+      "focus": "titre_carte",
+      "loupe": "titre_carte"
+    },
+    {
+      "text": "Deux : il publie sur ta fiche Google, chaque semaine.",
+      "step": 2,
+      "headline": "Il *publie* sur ta fiche",
+      "bg": "yellow",
+      "emoji": "📣",
+      "tone": "indigo",
+      "shot": "solo-posts-light",
+      "focus": "texte_post",
+      "loupe": "post"
+    },
+    {
+      "text": "Trois : il répond à tes avis clients.",
+      "step": 3,
+      "headline": "Il *répond* à tes avis",
+      "bg": "lime",
+      "emoji": "⭐",
+      "shot": "@review",
+      "author": "Sophie L.",
+      "review": "Intervention rapide, travail propre et devis respecté.",
+      "reply": "Merci Sophie ! Ravis d'avoir réglé cette fuite si vite."
+    },
+    {
+      "text": "Quatre : il surveille ta place sur Google Maps, et corrige si tu chutes.",
+      "step": 4,
+      "headline": "Il *surveille* ta place",
+      "bg": "green",
+      "emoji": "📍",
+      "tone": "green",
+      "shot": "solo-rapport-light",
+      "focus": "insight",
+      "loupe": "insight"
+    },
+    {
+      "text": "Commente AUDIT : je t'envoie ta carte Google Maps, gratuite.",
+      "headline": "Commente *AUDIT*",
+      "bg": "green",
+      "emoji": "🗺️",
+      "shot": "@cta",
+      "type": "AUDIT",
+      "sub": "ta carte Google Maps, gratuite 👇"
+    }
+  ]
+}
