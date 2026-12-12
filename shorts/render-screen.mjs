@@ -100,7 +100,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{margin:0;background:#000}
 #s{position:relative;width:${W}px;height:${H}px;overflow:hidden;font-family:Geist;background:#0b1020}
 .layer{position:absolute;left:0;top:0;width:${W}px;height:${H}px;overflow:hidden;will-change:transform}
-.layer img{position:absolute;left:0;top:0;transform-origin:0 0}
+.layer img{position:absolute;left:0;top:0;transform-origin:0 0}.layer img.spot{display:none}
 .mark{position:absolute;border-radius:18px;box-sizing:border-box;pointer-events:none}
 .mark b{position:absolute;left:-4px;bottom:calc(100% + 14px);white-space:nowrap;font-weight:800;font-size:40px;color:#fff;padding:10px 22px;border-radius:14px;letter-spacing:-.01em}
 .strike{position:absolute;height:8px;border-radius:4px;background:#ef4444;transform-origin:0 50%}
@@ -109,12 +109,12 @@ html,body{margin:0;background:#000}
 .shade{position:absolute;left:0;right:0;top:0;height:820px;z-index:8;background:linear-gradient(#000e,#000a 65%,#0000)}
 .hook span{background:#fff;color:#0a0a0a;font-weight:800;font-size:70px;letter-spacing:-.02em;padding:6px 26px;border-radius:18px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hook em{font-style:normal;color:#dc2626}
-.cap{position:absolute;left:70px;right:70px;top:1500px;z-index:8;text-align:center;line-height:1.45}
-.cap span{background:rgba(0,0,0,.78);color:#fff;font-weight:700;font-size:60px;letter-spacing:-.01em;padding:4px 20px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cap{position:absolute;left:50px;right:50px;top:1420px;z-index:8;text-align:center;line-height:1.1}
+.cap span{color:#fff;font-weight:900;font-size:92px;letter-spacing:-.03em;-webkit-text-stroke:10px #000;paint-order:stroke fill;text-shadow:0 8px 30px rgba(0,0,0,.9)}
 .cap i{font-style:normal;color:#fde047}
 .note{position:absolute;right:36px;top:${H - 90}px;z-index:9;font-family:'Geist Mono';font-size:26px;color:rgba(255,255,255,.85);background:rgba(0,0,0,.55);padding:8px 18px;border-radius:12px}
 .cta{position:absolute;inset:0;background:radial-gradient(1100px 900px at 50% 45%,#1e1b4b,#05060c 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
-.cta img{height:150px;margin-bottom:70px}.cta h1{font-size:120px;margin:0;letter-spacing:-.04em}
+.cta img{position:static;height:150px;margin-bottom:70px}.cta h1{font-size:120px;margin:0;letter-spacing:-.04em}
 .cta p{font-family:'Geist Mono';font-size:44px;margin:40px 0 0;background:#fff;color:#0a0a0b;padding:22px 46px;border-radius:999px}
 .bar{position:absolute;left:0;top:0;height:8px;background:#6366f1;z-index:10}
 .steps{position:absolute;left:50%;top:200px;transform:translateX(-50%);z-index:9;display:flex;align-items:center;gap:14px;background:rgba(0,0,0,.8);padding:16px 26px;border-radius:999px}
@@ -131,9 +131,12 @@ const COL={red:'#ef4444',green:'#22c55e',indigo:'#6366f1',amber:'#f59e0b'};
 // une couche par segment
 $('layers').innerHTML=SEG.map((s,i)=>s.shot==='@cta'
   ?'<div class="layer" id="L'+i+'"><div class="cta"><img src="'+LOGO+'"><h1>'+(s.ctaTitle||'Audit gratuit')+'</h1><p>'+(s.ctaLabel||'Lien en bio ↗')+'</p></div></div>'
-  :'<div class="layer" id="L'+i+'"><img src="'+SHOTS[s.shot].src+'"><div class="mark" id="M'+i+'"><b></b></div><div class="strike" id="K'+i+'"></div><div class="tap" id="T'+i+'"></div></div>').join('');
+  :'<div class="layer" id="L'+i+'"><img class="base" src="'+SHOTS[s.shot].src+'"><img class="spot" src="'+SHOTS[s.shot].src+'"><div class="mark" id="M'+i+'"><b></b></div><div class="strike" id="K'+i+'"></div><div class="tap" id="T'+i+'"></div></div>').join('');
 // caméra : vue {x,y,z} sur l'image ; une clé = focus (rectangle centré) ou y (haut de la vue)
-function view(shot,k){const S=SHOTS[shot],z=k.zoom||1,vw=W/z,vh=H/z;let x,y;
+function view(shot,k){const S=SHOTS[shot];let z=k.zoom||1;
+  // un zoom ne coupe jamais l'élément visé : il tient dans la largeur, marge comprise
+  if(k.focus&&S.rects[k.focus])z=Math.max(1,Math.min(z,W/(S.rects[k.focus][2]+90)));
+  const vw=W/z,vh=H/z;let x,y;
   if(k.focus){const r=S.rects[k.focus];x=r[0]+r[2]/2-vw/2;y=r[1]+r[3]/2-vh*(k.v??0.42)}else{x=k.x||0;y=k.y||0}
   return{x:Math.max(0,Math.min(S.width-vw,x)),y:Math.max(0,Math.min(S.height-vh,y)),z}}
 function camAt(i,u){const s=SEG[i],ks=(s.cam&&s.cam.length?s.cam:[{at:0,y:0}]).map(k=>({at:k.at||0,...view(s.shot,k)}));
@@ -142,7 +145,7 @@ function camAt(i,u){const s=SEG[i],ks=(s.cam&&s.cam.length?s.cam:[{at:0,y:0}]).m
 const CAP=SEG.map((s,i)=>{const words=s.text.replace(/[«»]/g,'').replace(/\\s+([:;?!])/g,'\u00a0$1').split(/[ \\n\\t]+/).filter(Boolean);const T=TIMES[i];const tot=words.reduce((a,w)=>a+w.length+1,0);let acc=0;
   const Wd=WORDS&&WORDS[i]&&WORDS[i].length===words.length?WORDS[i]:null;
   const ws=words.map((w,k)=>{const a=T.start+(T.end-T.start)*acc/tot;acc+=w.length+1;return{w,t:Wd?Wd[k]:a}});const groups=[];
-  for(let k=0;k<ws.length;){let g=[ws[k++]];while(k<ws.length&&g.length<6&&!/[.:?!,]$/.test(g.at(-1).w))g.push(ws[k++]);groups.push(g)}return groups});
+  for(let k=0;k<ws.length;){let g=[ws[k++]];while(k<ws.length&&g.length<3&&!/[.:?!,]$/.test(g.at(-1).w))g.push(ws[k++]);groups.push(g)}return groups});
 window.render=function(f){
   const t=f/FPS; $('bar').style.width=(100*t/DUR)+'%';
   let si=TIMES.findIndex((x,i)=>t<(TIMES[i+1]?TIMES[i+1].start-0.15:1e9)); if(si<0)si=TIMES.length-1;
@@ -158,8 +161,12 @@ window.render=function(f){
     const D=TIMES[i].end-TIMES[i].start, u=cl((t-TIMES[i].start)/Math.max(0.5,D));
     // un segment sur la même prise part de là où le précédent s'est arrêté
     let c=camAt(i,u); if(same){const p=camAt(i-1,1),e=ease((t-TIMES[i].start+0.15)/0.7);if(e<1)c={x:p.x+(c.x-p.x)*e,y:p.y+(c.y-p.y)*e,z:p.z+(c.z-p.z)*e}}
-    const img=L.querySelector('img');img.style.transform='translate('+(-c.x*c.z)+'px,'+(-c.y*c.z)+'px) scale('+c.z+')';
-    const S=SHOTS[s.shot], P=(r,pad=14)=>({l:(r[0]-pad-c.x)*c.z,t:(r[1]-pad-c.y)*c.z,w:(r[2]+2*pad)*c.z,h:(r[3]+2*pad)*c.z});
+    const tf='translate('+(-c.x*c.z)+'px,'+(-c.y*c.z)+'px) scale('+c.z+')', img=L.querySelector('img.base'), sp=L.querySelector('img.spot');
+    img.style.transform=tf; sp.style.transform=tf;
+    const sr=s.mark&&SHOTS[s.shot].rects[s.mark.rect], sk=sr?eo((u-(s.mark.at??0.25))*D/0.45):0;
+    img.style.filter=sk?'blur('+(7*sk)+'px) brightness('+(1-0.6*sk)+')':'';
+    if(sr&&sk>0){const S0=SHOTS[s.shot],pd=26;sp.style.display='block';sp.style.clipPath='inset('+(sr[1]-pd)+'px '+(S0.width-sr[0]-sr[2]-pd)+'px '+(S0.height-sr[1]-sr[3]-pd)+'px '+(sr[0]-pd)+'px round 22px)'}else sp.style.display='none';
+    const S=SHOTS[s.shot], P=(r,pad=26)=>({l:(r[0]-pad-c.x)*c.z,t:(r[1]-pad-c.y)*c.z,w:(r[2]+2*pad)*c.z,h:(r[3]+2*pad)*c.z});
     const M=$('M'+i),K=$('K'+i),T=$('T'+i);M.style.opacity=0;K.style.opacity=0;T.style.opacity=0;
     if(s.mark&&S.rects[s.mark.rect]){const k=(u-(s.mark.at??0.25))*D/0.45,col=COL[s.mark.color||'indigo'];
       if(k>0){const p=P(S.rects[s.mark.rect]);Object.assign(M.style,{left:p.l+'px',top:p.t+'px',width:p.w+'px',height:p.h+'px',opacity:cl(k*2),

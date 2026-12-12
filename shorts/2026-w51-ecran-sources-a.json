@@ -2,118 +2,125 @@
   "id": "short-ecran-sources-a",
   "rubrique": "En coulisses",
   "note": "Démo · entreprise fictive",
+  "steps": 3,
+  "keywords": [
+    "fini",
+    "officielles",
+    "retirés",
+    "AUDIT"
+  ],
   "segments": [
     {
-      "text": "Un article sur votre propre site qui envoie vos clients vers un comparateur, ou chez un concurrent. Ça arrive.",
-      "hook": "Votre article envoie vos clients *ailleurs* ?",
+      "text": "Ton propre site envoie tes clients ailleurs.",
+      "hook": "Ton site envoie tes clients *ailleurs*",
       "shot": "s08-article-avant",
       "cam": [
         {
           "at": 0,
-          "focus": "paragraphe",
-          "zoom": 1.12,
-          "v": 0.6
+          "focus": "lien",
+          "zoom": 1.25,
+          "v": 0.62
         },
         {
           "at": 1,
           "focus": "lien",
-          "zoom": 1.12,
-          "v": 0.6
+          "zoom": 1.6,
+          "v": 0.62
         }
       ],
       "mark": {
         "rect": "lien",
         "color": "red",
-        "label": "Lien vers un tiers",
-        "at": 0.3
+        "at": -0.5
       }
     },
     {
-      "text": "Cette semaine, nos articles ont changé de règle : ils ne citent que des sources officielles.",
+      "text": "Chez EZIO, c'est fini.",
+      "say": "Chez Ézio, c'est fini.",
       "shot": "s08-articles",
       "cam": [
         {
           "at": 0,
-          "y": 0
-        },
-        {
-          "at": 0.35,
-          "y": 0
+          "focus": "carte",
+          "zoom": 1.0
         },
         {
           "at": 1,
-          "y": 1700
+          "focus": "carte",
+          "zoom": 1.15
         }
-      ]
+      ],
+      "mark": {
+        "rect": "carte",
+        "color": "indigo",
+        "at": -0.2
+      },
+      "tap": {
+        "rect": "titre_carte",
+        "at": 0.7
+      }
     },
     {
-      "text": "Un : administrations, organismes publics, universités. Les comparateurs et les concurrents sont écartés dès la recherche.",
+      "text": "Un : que des sources officielles.",
+      "step": 1,
       "shot": "s08-article-apres",
       "cam": [
         {
           "at": 0,
-          "focus": "corps",
-          "zoom": 1.0
+          "focus": "officiel",
+          "zoom": 1.3
         },
         {
-          "at": 0.5,
+          "at": 1,
           "focus": "officiel",
-          "zoom": 1.12
+          "zoom": 1.6
         }
       ],
       "mark": {
         "rect": "officiel",
         "color": "green",
-        "label": "Source officielle",
-        "at": 0.45
-      },
-      "step": 1
+        "at": 0.1
+      }
     },
     {
-      "text": "Deux : juste avant l'enregistrement, tout lien vers un tiers est retiré. Le texte, lui, reste.",
+      "text": "Deux : les liens vers un concurrent ? Retirés.",
+      "step": 2,
       "shot": "s08-article-apres",
       "cam": [
         {
           "at": 0,
           "focus": "texte",
-          "zoom": 1.12
+          "zoom": 1.5
         }
       ],
       "mark": {
         "rect": "texte",
         "color": "indigo",
-        "label": "Lien retiré, texte gardé",
-        "at": 0.2
-      },
-      "step": 2
+        "at": 0.1
+      }
     },
     {
-      "text": "Trois : vos liens à vous sont gardés : votre site, votre page contact, votre téléphone.",
+      "text": "Trois : tes liens à toi restent.",
+      "step": 3,
       "shot": "s08-article-apres",
       "cam": [
         {
           "at": 0,
           "focus": "contact",
-          "zoom": 1.12
+          "zoom": 1.6
         }
       ],
       "mark": {
         "rect": "contact",
         "color": "green",
-        "label": "Gardé",
-        "at": 0.3
-      },
-      "step": 3
+        "at": 0.1
+      }
     },
     {
-      "text": "Que dit Google de votre site ? L'audit est gratuit : lien en bio.",
-      "shot": "@cta"
+      "text": "Commente AUDIT, je teste ton site.",
+      "shot": "@cta",
+      "ctaTitle": "Commente AUDIT",
+      "ctaLabel": "je teste ton site"
     }
-  ],
-  "steps": 3,
-  "keywords": [
-    "officielles",
-    "retiré",
-    "gardés"
   ]
 }
