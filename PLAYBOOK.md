@@ -41,6 +41,14 @@ Paris est à UTC+1 en hiver, UTC+2 en été ; Melbourne à UTC+11 en été austr
 7. **Un seul tableau de bord dans le bilan hebdomadaire**, par Reel : part de passage avant 3 s (objectif : **moins de 50 %**), portée auprès des non-abonnés, temps de visionnage moyen ; pour le compte : abonnés et clics sur le lien en bio (`profile_links_taps`). Comparer à la semaine précédente.
 8. **Question ouverte** : si la cible principale est l'agence plutôt que l'artisan, LinkedIn est probablement le meilleur canal pour elle ; Instagram vise les commerçants eux-mêmes.
 
+## Reels « écran » (prototype du 12/12/2026, en essai)
+
+Demande de Noé : des vidéos plus réelles, moins artificielles. Direction choisie : **le vrai produit EZIO**, filmé comme un enregistrement d'écran, **sans Scout**.
+
+- `shorts/capture-screens.mjs <capture.json> --state <session>` photographie de vraies pages d'EZIO (largeur téléphone, page entière) et relève les rectangles nommés ; sortie dans `shorts/screens/<nom>.png` + `.json`. Les données viennent d'une **base de démonstration locale** (organisation fictive « Plomberie Durand »), jamais d'un vrai client sans accord ; la vidéo porte « Démo · entreprise fictive ».
+- `shorts/render-screen.mjs <spec> [voix] [--preview] [--cuts] [--words]` : défilement, zoom, encadré (`mark`), toucher (`tap`), accroche en encadré blanc dès la première image, sous-titres façon Instagram, carte de fin « Audit gratuit ». Même voix et mêmes options que `render-short.mjs`.
+- Limite : la page Positions locales (la carte) a besoin de Google Maps, inaccessible depuis le bac à sable. Pour la rubrique Le radar, il faut des captures fournies par Noé (ou l'accès à Google Maps et une clé).
+
 ## Les 5 rubriques (rotation)
 
 | Rubrique | Eyebrow | Thème | Contenu type |
