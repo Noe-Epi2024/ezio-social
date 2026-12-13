@@ -1,0 +1,69 @@
+{
+  "id": "short-pop-radar-b",
+  "note": "Démo · entreprise et chiffres fictifs",
+  "steps": 3,
+  "segments": [
+    {
+      "text": "Ta place sur Google Maps cette semaine ? Personne ne te la donne.",
+      "headline": "Ta place sur Maps ? *Mystère*",
+      "bg": "red",
+      "emoji": "🤷",
+      "shot": "@fiche",
+      "cardTitle": "Position cette semaine : ?"
+    },
+    {
+      "text": "Chaque lundi, EZIO t'envoie ton rapport local.",
+      "say": "Chaque lundi, Ézio t'envoie ton rapport local.",
+      "headline": "Chaque *lundi*, ton rapport",
+      "bg": "orange",
+      "emoji": "📬",
+      "tone": "indigo",
+      "shot": "solo-rapport-light",
+      "focus": "titre",
+      "loupe": "titre"
+    },
+    {
+      "text": "Un : ta part de visibilité sur la carte, et ce qu'elle a gagné.",
+      "step": 1,
+      "headline": "Ta *visibilité* sur la carte",
+      "bg": "yellow",
+      "emoji": "🗺️",
+      "tone": "green",
+      "shot": "solo-rapport-light",
+      "focus": "visibilite",
+      "loupe": "visibilite"
+    },
+    {
+      "text": "Deux : en clair, ce qui a bougé, et pourquoi.",
+      "step": 2,
+      "headline": "Ce qui a bougé, *en clair*",
+      "bg": "lime",
+      "emoji": "💡",
+      "tone": "indigo",
+      "shot": "solo-rapport-light",
+      "focus": "insight",
+      "loupe": "insight"
+    },
+    {
+      "text": "Trois : si tu chutes, EZIO lance la correction. Un article, un post sur ta fiche.",
+      "say": "Trois : si tu chutes, Ézio lance la correction. Un article, un post sur ta fiche.",
+      "step": 3,
+      "headline": "Tu chutes ? EZIO *corrige*",
+      "bg": "green",
+      "emoji": "🛠️",
+      "tone": "green",
+      "shot": "solo-posts-light",
+      "focus": "texte_post",
+      "loupe": "post"
+    },
+    {
+      "text": "Commente AUDIT : je t'envoie ta carte Google Maps, gratuite.",
+      "headline": "Commente *AUDIT*",
+      "bg": "green",
+      "emoji": "🗺️",
+      "shot": "@cta",
+      "type": "AUDIT",
+      "sub": "ta carte Google Maps, gratuite 👇"
+    }
+  ]
+}

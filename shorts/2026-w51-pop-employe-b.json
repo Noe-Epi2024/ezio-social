@@ -1,0 +1,68 @@
+{
+  "id": "short-pop-employe-b",
+  "note": "Démo · entreprise et chiffres fictifs",
+  "steps": 4,
+  "segments": [
+    {
+      "text": "Ta fiche Google n'a rien publié depuis des mois ? Voici ton employé Google, pour trois euros trente-trois par jour.",
+      "headline": "Ta fiche Google *dort* ?",
+      "bg": "red",
+      "emoji": "😴",
+      "shot": "@fiche",
+      "cardTitle": "Dernier post : il y a 8 mois"
+    },
+    {
+      "text": "Un : il écrit tes articles, sur ton métier et ta ville.",
+      "step": 1,
+      "headline": "Il *écrit* tes articles",
+      "bg": "orange",
+      "emoji": "✍️",
+      "tone": "indigo",
+      "shot": "solo-articles-light",
+      "focus": "titre_carte",
+      "loupe": "titre_carte"
+    },
+    {
+      "text": "Deux : il publie sur ta fiche Google, chaque semaine.",
+      "step": 2,
+      "headline": "Il *publie* sur ta fiche",
+      "bg": "yellow",
+      "emoji": "📣",
+      "tone": "indigo",
+      "shot": "solo-posts-light",
+      "focus": "texte_post",
+      "loupe": "post"
+    },
+    {
+      "text": "Trois : il répond à tes avis clients.",
+      "step": 3,
+      "headline": "Il *répond* à tes avis",
+      "bg": "lime",
+      "emoji": "⭐",
+      "shot": "@review",
+      "author": "Sophie L.",
+      "review": "Intervention rapide, travail propre et devis respecté.",
+      "reply": "Merci Sophie ! Ravis d'avoir réglé cette fuite si vite."
+    },
+    {
+      "text": "Quatre : il surveille ta place sur Google Maps, et corrige si tu chutes.",
+      "step": 4,
+      "headline": "Il *surveille* ta place",
+      "bg": "green",
+      "emoji": "📍",
+      "tone": "green",
+      "shot": "solo-rapport-light",
+      "focus": "insight",
+      "loupe": "insight"
+    },
+    {
+      "text": "Commente AUDIT : je t'envoie ta carte Google Maps, gratuite.",
+      "headline": "Commente *AUDIT*",
+      "bg": "green",
+      "emoji": "🗺️",
+      "shot": "@cta",
+      "type": "AUDIT",
+      "sub": "ta carte Google Maps, gratuite 👇"
+    }
+  ]
+}

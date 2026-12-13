@@ -1,0 +1,71 @@
+{
+  "id": "short-pop-radar-a",
+  "note": "Démo · entreprise et chiffres fictifs",
+  "steps": 3,
+  "segments": [
+    {
+      "text": "Tu montes ou tu chutes sur Google Maps ? Sans rapport, impossible à dire.",
+      "headline": "Tu *montes* ou tu chutes ?",
+      "bg": "red",
+      "emoji": "🎢",
+      "tone": "red",
+      "shot": "solo-rapport-light",
+      "focus": "position",
+      "loupe": "position"
+    },
+    {
+      "text": "Chaque lundi, EZIO t'envoie ton rapport local.",
+      "say": "Chaque lundi, Ézio t'envoie ton rapport local.",
+      "headline": "Chaque *lundi*, ton rapport",
+      "bg": "orange",
+      "emoji": "📬",
+      "tone": "indigo",
+      "shot": "solo-rapport-light",
+      "focus": "titre",
+      "loupe": "titre"
+    },
+    {
+      "text": "Un : ta part de visibilité sur la carte, et ce qu'elle a gagné.",
+      "step": 1,
+      "headline": "Ta *visibilité* sur la carte",
+      "bg": "yellow",
+      "emoji": "🗺️",
+      "tone": "green",
+      "shot": "solo-rapport-light",
+      "focus": "visibilite",
+      "loupe": "visibilite"
+    },
+    {
+      "text": "Deux : en clair, ce qui a bougé, et pourquoi.",
+      "step": 2,
+      "headline": "Ce qui a bougé, *en clair*",
+      "bg": "lime",
+      "emoji": "💡",
+      "tone": "indigo",
+      "shot": "solo-rapport-light",
+      "focus": "insight",
+      "loupe": "insight"
+    },
+    {
+      "text": "Trois : si tu chutes, EZIO lance la correction. Un article, un post sur ta fiche.",
+      "say": "Trois : si tu chutes, Ézio lance la correction. Un article, un post sur ta fiche.",
+      "step": 3,
+      "headline": "Tu chutes ? EZIO *corrige*",
+      "bg": "green",
+      "emoji": "🛠️",
+      "tone": "green",
+      "shot": "solo-posts-light",
+      "focus": "texte_post",
+      "loupe": "post"
+    },
+    {
+      "text": "Commente AUDIT : je t'envoie ta carte Google Maps, gratuite.",
+      "headline": "Commente *AUDIT*",
+      "bg": "green",
+      "emoji": "🗺️",
+      "shot": "@cta",
+      "type": "AUDIT",
+      "sub": "ta carte Google Maps, gratuite 👇"
+    }
+  ]
+}
