@@ -1,0 +1,23 @@
+{
+  "id": "short-pop-avis-a",
+  "note": "Démo · entreprise et avis fictifs",
+  "segments": [
+    { "text": "Des avis sans réponse ? Tes futurs clients les lisent.",
+      "headline": "Avis sans réponse ? *Tes clients le voient*", "bg": "red", "emoji": "👀", "shot": "@review", "stars": 2,
+      "author": "Julie R.", "review": "Personne n'a rappelé après le devis. Dommage.", "waiting": "12 jours" },
+    { "text": "EZIO rédige la réponse, dans ton ton.", "say": "Ézio rédige la réponse, dans ton ton.",
+      "headline": "EZIO *rédige* la réponse", "bg": "orange", "emoji": "✍️", "shot": "@review", "stars": 2,
+      "author": "Julie R.", "review": "Personne n'a rappelé après le devis. Dommage.",
+      "reply": "Bonjour Julie, vous avez raison, nous aurions dû vous rappeler. Je vous appelle demain pour finaliser le devis." },
+    { "text": "Il reprend ce que le client a vraiment dit.",
+      "headline": "Il *reprend* ce que dit le client", "bg": "yellow", "emoji": "🎯", "shot": "@review", "stars": 5,
+      "author": "Karim B.", "review": "Ballon d'eau chaude changé en deux heures, top.",
+      "reply": "Merci Karim ! Deux heures chrono pour votre ballon, ça nous fait plaisir." },
+    { "text": "Il passe toutes les trois heures. Jusqu'à cent avis par mois.",
+      "headline": "Toutes les *3 heures*", "bg": "green", "emoji": "⏱️", "shot": "@review", "stars": 5,
+      "author": "Léa M.", "review": "Rapide et sympa, je recommande.",
+      "reply": "Merci Léa, à bientôt !" },
+    { "text": "Commente AVIS : je t'envoie trois modèles de réponse.",
+      "headline": "Commente *AVIS*", "bg": "green", "emoji": "💬", "shot": "@cta", "type": "AVIS", "sub": "3 modèles de réponse 👇" }
+  ]
+}

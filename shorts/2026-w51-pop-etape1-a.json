@@ -1,0 +1,20 @@
+{
+  "id": "short-pop-etape1-a",
+  "note": "Démo · entreprise fictive",
+  "steps": 5,
+  "segments": [
+    { "text": "Ta fiche Google est créée ? C'était l'étape une sur cinq.", "step": 1,
+      "headline": "Fiche Google créée ? *Étape 1 sur 5*", "bg": "red", "emoji": "🤔", "shot": "@fiche", "cardTitle": "Fiche créée", "check": true },
+    { "text": "Deux : la catégorie que tes clients cherchent vraiment.", "step": 2,
+      "headline": "La bonne *catégorie*", "bg": "orange", "emoji": "🎯", "shot": "@fiche", "cardTitle": "Catégories", "chips": ["Plombier", "Chauffagiste", "Dépannage"] },
+    { "text": "Trois : des avis chaque semaine, et une réponse à chacun.", "step": 3,
+      "headline": "Des avis *et tes réponses*", "bg": "yellow", "emoji": "⭐", "shot": "@review",
+      "author": "Marc D.", "review": "Chaudière réparée le jour même, très pro.", "reply": "Merci Marc, au plaisir de vous revoir pour l'entretien !" },
+    { "text": "Quatre : des posts réguliers sur ta fiche.", "step": 4,
+      "headline": "Des posts *chaque semaine*", "bg": "lime", "emoji": "📣", "tone": "indigo", "shot": "solo-posts-light", "focus": "texte_post", "loupe": "post" },
+    { "text": "Cinq : un site qui nomme tes services et ta ville.", "step": 5,
+      "headline": "Un site qui *parle de toi*", "bg": "green", "emoji": "🌐", "tone": "green", "shot": "solo-articles-light", "focus": "titre_carte", "loupe": "titre_carte" },
+    { "text": "EZIO fait les quatre suivantes avec toi. Commente CHECK, je t'envoie la liste.", "say": "Ézio fait les quatre suivantes avec toi. Commente CHECK, je t'envoie la liste.",
+      "headline": "Commente *CHECK*", "bg": "green", "emoji": "✅", "shot": "@cta", "type": "CHECK", "sub": "la liste des 5 étapes 👇" }
+  ]
+}
