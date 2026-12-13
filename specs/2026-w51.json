@@ -1,0 +1,69 @@
+{
+ "week": "2026-w51",
+ "items": [
+  {
+   "id": "post-jeu-fiche-absente-maps",
+   "format": "post",
+   "slides": [
+    {
+     "kind": "hook",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "01/06",
+     "title": "Votre fiche Google *n'apparaît pas* sur Maps ?"
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "02/06",
+     "title": "Cause 1 : la fiche n'est *pas active*.",
+     "bullets": [
+      "Validation jamais terminée, ou fiche suspendue.",
+      "Le geste : ouvrez votre compte gestionnaire. Google y affiche l'état de la fiche et l'étape qui manque."
+     ]
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "03/06",
+     "title": "Cause 2 : la *mauvaise* catégorie principale.",
+     "bullets": [
+      "Vous êtes « Entreprise de rénovation », vos clients cherchent « plombier ».",
+      "Le geste : choisissez la catégorie qui dit exactement ce que les gens tapent."
+     ]
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "04/06",
+     "title": "Cause 3 : la recherche est *trop loin*.",
+     "bullets": [
+      "Google montre d'abord les entreprises proches de celui qui cherche.",
+      "Le geste : testez depuis votre quartier avant de conclure, et déclarez votre zone d'intervention."
+     ]
+    },
+    {
+     "kind": "text",
+     "theme": "jour",
+     "eyebrow": "Geste SEO local",
+     "page": "05/06",
+     "title": "Causes 4 et 5 : *doublon*, fiche incomplète.",
+     "bullets": [
+      "Deux fiches pour la même adresse se font concurrence : signalez celle en trop.",
+      "Horaires, services, description, photos vides : remplissez tout ce que Google vous propose."
+     ]
+    },
+    {
+     "kind": "cta",
+     "page": "06/06",
+     "eyebrow": "Votre tour",
+     "title": "Où votre fiche *disparaît*-elle ?",
+     "body": "Audit gratuit : votre fiche contrôlée point par point, et votre place sur la carte, rue par rue. Lien en bio."
+    }
+   ]
+  }
+ ]
+}
