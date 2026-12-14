@@ -8,7 +8,7 @@ Ce fichier est la source de vérité des tâches hebdomadaires. Le compte est **
 2. **Pas de chiffre inventé.** Toute grille, tout chiffre qui n'est pas une mesure réelle porte « Exemple illustratif » dans le visuel (champ `note`) et « entreprise fictive / données fictives » dans la légende. Aucun nom de client sans accord écrit.
 3. **Neutralité fournisseur.** On ne nomme jamais de fournisseur d'IA pour désigner ce qui fait tourner EZIO (« l'IA », « le moteur »). Exception : les assistants **mesurés** (ChatGPT, Gemini, Perplexity) dans la rubrique Visibilité IA, parce qu'ils sont le média du client.
 4. **5 hashtags maximum** par post, en fin de légende.
-5. **Pas d'automatisation interdite par Instagram** : aucun follow, aucun like, aucun message privé à froid. **Seule exception (décidée par Noé le 12/12/2026)** : la réponse privée automatique à une personne qui a commenté le mot-clé d'un Reel, via l'API officielle de Meta (Private Replies : un message par commentaire, sous 7 jours), par un outil que Noé met en place et dont il valide le texte. Les réponses publiques aux commentaires restent validées une par une.
+5. **Pas d'automatisation interdite par Instagram** : aucun follow, aucun like, aucun message privé à froid. **Seule exception (décidée par Noé le 12/12/2026)** : la réponse privée automatique à une personne qui a commenté le mot-clé d'un Reel, via l'API officielle de Meta (Private Replies : un message par commentaire, sous 7 jours), par un outil que Noé met en place et dont il valide le texte. **Réponses publiques aux commentaires : automatiques depuis le 14/12/2026 (décision de Noé, la validation une par une est supprimée)**, dans les limites de la section « Commentaires ».
 6. **Vouvoiement** dans les carrousels et le reste du compte ; **tutoiement dans les Reels** (vidéo et légende), décidé par Noé le 12/12/2026, comme les Reels qui marchent dans la niche. Ton direct et concret, aucune promesse de résultat en jours.
 
 ## Rythme hebdomadaire (heures de Paris)
@@ -143,7 +143,14 @@ Scout, la mascotte (design system « EZIO Instagram », § 10 et 11), présente 
 
 ## Commentaires
 
-Chaque semaine, lire les commentaires récents (connecteur Windsor `instagram`, champs comment). Proposer une réponse pour chacun qui en mérite une ; ne publier une réponse (`reply_to_comment`) qu'après accord. Ne jamais masquer ni supprimer un commentaire sans accord, sauf spam évident signalé à Noé.
+**Décidé par Noé le 14/12/2026 : Claude répond seul aux commentaires**, sans validation préalable, via la tâche programmée « Réponses aux commentaires Instagram » (3 passages par jour) et pendant les sessions hebdomadaires.
+
+- Lire les commentaires des 30 derniers jours (Windsor `instagram`, champs `comment_*`). Répondre (`reply_to_comment`) à chaque commentaire d'un tiers sans réponse de @ezio.seo et absent de `state.json` → `comments_handled`. Y consigner chaque commentaire traité (id, date, action, id de la réponse).
+- Ton : tutoiement sous un Reel publié depuis le 14/12, vouvoiement ailleurs. Une à trois phrases, utiles et concrètes ; renvoi à l'audit gratuit (lien en bio) seulement si ça vient naturellement.
+- Interdits dans une réponse : chiffre ou résultat promis, prix autre que ceux du forfait, nom de fournisseur d'IA pour désigner le moteur, nom de client, lien autre que « lien en bio ».
+- **Ne pas répondre, et prévenir Noé** (PushNotification) : commentaire négatif ou plainte, question sur un contrat, un paiement ou un compte client, demande de devis, critique d'EZIO, propos agressifs, sujet sensible ; et tout commentaire du mot-clé d'un Reel (AUDIT, AVIS, CHECK…) tant que la réponse privée automatique n'existe pas : Noé envoie le message privé à la main. Pour un mot-clé, une réponse publique courte reste permise (« Je t'envoie ça en message privé 👋 »).
+- 10 réponses au plus par passage. Spam évident : ne pas répondre, le signaler à Noé ; ne jamais masquer ni supprimer un commentaire sans son accord.
+- Jamais de like, de follow ni de message privé automatisé (règle 5).
 
 ## Windsor
 

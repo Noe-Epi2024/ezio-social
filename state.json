@@ -267,5 +267,14 @@
         "shorts/2026-w50-nom-de-fiche-b.json"
       ]
     }
+  ],
+  "comments_handled": [
+    {
+      "comment_id": "17919355269538781",
+      "media_id": "18116231396190462",
+      "date": "2026-12-14",
+      "action": "replied",
+      "reply_id": "18362615809171788"
+    }
   ]
 }
