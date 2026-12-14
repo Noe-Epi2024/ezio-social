@@ -50,3 +50,8 @@
 - « Ma fiche Google n'apparaît pas sur Google Maps » : 6 slides, une cause par slide (fiche non validée ou suspendue, mauvaise catégorie principale, zone trop éloignée de la recherche, fiche en double, fiche incomplète), chacune avec le geste qui la corrige ; dernière slide vers l'audit gratuit (ezioseo.com/roi)
 - Suivre sa position sur Google Maps : pourquoi un seul chiffre ment, ce que montre une grille rue par rue, comment la lire en 30 secondes ; dernière slide vers ezioseo.com/help/reading-the-grid
 - Un avis Google injuste : ce qu'on peut faire signaler (faux avis, conflit d'intérêts, hors sujet), ce qu'on ne peut pas faire supprimer, et la réponse publique qui rattrape le lecteur suivant ; dernière slide vers ezioseo.com/help/review-replies
+
+## Issus des articles du blog (SEO S51, 14/12) — carrousels relais
+- Choisir un logiciel de SEO local : 7 critères, un par slide (grille Google Maps et non position unique, réponses aux avis, posts sur la fiche, contenu du site, visibilité dans les assistants IA, sans engagement, ce qui est automatique vs ce qui n'est qu'une alerte) ; dernière slide vers ezioseo.com/pricing
+- Les photos de votre fiche Google : lesquelles publier (façade, intérieur, équipe, réalisations), lesquelles éviter, à quel rythme les renouveler ; dernière slide vers ezioseo.com/docs/local-seo
+- Être recommandé par ChatGPT ou Gemini quand on est une entreprise locale : ce que les assistants lisent (fiche complète, avis, pages qui répondent clairement), le test à refaire chaque mois ; dernière slide vers ezioseo.com/docs/geo-mastery
