@@ -182,34 +182,30 @@
       "rubrique": "Geste SEO local",
       "sujet": "Ma fiche Google n'apparaît pas sur Google Maps : 5 causes",
       "media_id": "18135727174880827"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "reel-10-employe-google",
+      "type": "reel",
+      "version": "B",
+      "rubrique": "Auto-healing",
+      "sujet": "Ton employé Google à 3,33 €/jour : ce que fait le forfait Solo",
+      "media_id": "17975557425191419",
+      "note": "Reel normal : Reels d'essai refusés (trop peu d'abonnés), choix de Noé le 18/12"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "reel-11-avis-sans-reponse",
+      "type": "reel",
+      "version": "B",
+      "rubrique": "Geste SEO local",
+      "sujet": "Des avis sans réponse : EZIO rédige la réponse dans ton ton",
+      "media_id": "18007767963013023",
+      "note": "Reel normal : Reels d'essai refusés (trop peu d'abonnés), choix de Noé le 18/12"
     }
   ],
   "ready_not_published": [],
   "approved_pending": [
-    {
-      "id": "reel-10-employe-google",
-      "slot": "2026-12-14T18:00 Paris",
-      "type": "reel-trial-ab",
-      "rubrique": "Auto-healing",
-      "sujet": "Ton employé Google à 3,33 €/jour : ce que fait le forfait Solo",
-      "specs": [
-        "shorts/2026-w51-pop-employe-a.json",
-        "shorts/2026-w51-pop-employe-b.json"
-      ],
-      "approved": "2026-12-14 (Noé)"
-    },
-    {
-      "id": "reel-11-avis-sans-reponse",
-      "slot": "2026-12-16T18:00 Paris",
-      "type": "reel-trial-ab",
-      "rubrique": "Geste SEO local",
-      "sujet": "Des avis sans réponse : EZIO rédige la réponse dans ton ton",
-      "specs": [
-        "shorts/2026-w51-pop-avis-a.json",
-        "shorts/2026-w51-pop-avis-b.json"
-      ],
-      "approved": "2026-12-14 (Noé)"
-    },
     {
       "id": "reel-12-rapport-du-lundi",
       "slot": "2026-12-18T18:00 Paris",
