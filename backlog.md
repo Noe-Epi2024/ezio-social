@@ -47,7 +47,7 @@
 - Votre fiche Google a changé sans vous : qui peut la modifier, comment le repérer, comment rétablir la bonne version ; dernière slide vers ezioseo.com/help/listing-upkeep
 
 ## Issus des articles du blog (SEO S50, 07/12) — carrousels relais
-- « Ma fiche Google n'apparaît pas sur Google Maps » : 6 slides, une cause par slide (fiche non validée ou suspendue, mauvaise catégorie principale, zone trop éloignée de la recherche, fiche en double, fiche incomplète), chacune avec le geste qui la corrige ; dernière slide vers l'audit gratuit (ezioseo.com/roi)
+- ~~« Ma fiche Google n'apparaît pas sur Google Maps » : 6 slides, une cause par slide (fiche non validée ou suspendue, mauvaise catégorie principale, zone trop éloignée de la recherche, fiche en double, fiche incomplète), chacune avec le geste qui la corrige ; dernière slide vers l'audit gratuit (ezioseo.com/roi)~~ (publié le 17/12)
 - Suivre sa position sur Google Maps : pourquoi un seul chiffre ment, ce que montre une grille rue par rue, comment la lire en 30 secondes ; dernière slide vers ezioseo.com/help/reading-the-grid
 - Un avis Google injuste : ce qu'on peut faire signaler (faux avis, conflit d'intérêts, hors sujet), ce qu'on ne peut pas faire supprimer, et la réponse publique qui rattrape le lecteur suivant ; dernière slide vers ezioseo.com/help/review-replies
 
