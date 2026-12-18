@@ -202,23 +202,19 @@
       "sujet": "Des avis sans réponse : EZIO rédige la réponse dans ton ton",
       "media_id": "18007767963013023",
       "note": "Reel normal : Reels d'essai refusés (trop peu d'abonnés), choix de Noé le 18/12"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "reel-12-rapport-du-lundi",
+      "type": "reel",
+      "version": "B",
+      "rubrique": "Le radar",
+      "sujet": "Tu montes ou tu chutes sur Maps ? Le rapport local du lundi",
+      "media_id": "18149693038714906"
     }
   ],
   "ready_not_published": [],
-  "approved_pending": [
-    {
-      "id": "reel-12-rapport-du-lundi",
-      "slot": "2026-12-18T18:00 Paris",
-      "type": "reel-trial-ab",
-      "rubrique": "Le radar",
-      "sujet": "Tu montes ou tu chutes sur Maps ? Le rapport local du lundi",
-      "specs": [
-        "shorts/2026-w51-pop-radar-a.json",
-        "shorts/2026-w51-pop-radar-b.json"
-      ],
-      "approved": "2026-12-14 (Noé)"
-    }
-  ],
+  "approved_pending": [],
   "hook_test": [],
   "submitted_for_review": [
     {
