@@ -55,3 +55,8 @@
 - Choisir un logiciel de SEO local : 7 critères, un par slide (grille Google Maps et non position unique, réponses aux avis, posts sur la fiche, contenu du site, visibilité dans les assistants IA, sans engagement, ce qui est automatique vs ce qui n'est qu'une alerte) ; dernière slide vers ezioseo.com/pricing
 - Les photos de votre fiche Google : lesquelles publier (façade, intérieur, équipe, réalisations), lesquelles éviter, à quel rythme les renouveler ; dernière slide vers ezioseo.com/docs/local-seo
 - Être recommandé par ChatGPT ou Gemini quand on est une entreprise locale : ce que les assistants lisent (fiche complète, avis, pages qui répondent clairement), le test à refaire chaque mois ; dernière slide vers ezioseo.com/docs/geo-mastery
+
+## Issus des articles du blog (SEO S52, 21/12) — carrousels relais
+- Auditer sa fiche Google soi-même : 10 points, un par slide (catégorie principale, catégories secondaires, description, horaires et horaires exceptionnels, services, photos récentes, avis et réponses, posts, lien du site, position sur la carte autour de l'adresse) ; dernière slide vers l'audit gratuit (ezioseo.com/roi)
+- La description de votre fiche Google en 750 caractères : ce qu'elle doit dire (métier, zone, spécialités, preuve), ce qui est interdit (liens, promotions, majuscules), un exemple avant/après ; dernière slide vers ezioseo.com/docs/local-seo
+- Répondre automatiquement aux avis Google sans sonner robot : ce qu'on peut automatiser (remercier, reprendre un détail de l'avis), ce qui reste humain (avis négatif sérieux), la cadence qui reste naturelle ; dernière slide vers ezioseo.com/help/review-replies
