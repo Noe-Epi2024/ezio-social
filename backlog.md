@@ -60,3 +60,8 @@
 - Auditer sa fiche Google soi-même : 10 points, un par slide (catégorie principale, catégories secondaires, description, horaires et horaires exceptionnels, services, photos récentes, avis et réponses, posts, lien du site, position sur la carte autour de l'adresse) ; dernière slide vers l'audit gratuit (ezioseo.com/roi)
 - La description de votre fiche Google en 750 caractères : ce qu'elle doit dire (métier, zone, spécialités, preuve), ce qui est interdit (liens, promotions, majuscules), un exemple avant/après ; dernière slide vers ezioseo.com/docs/local-seo
 - Répondre automatiquement aux avis Google sans sonner robot : ce qu'on peut automatiser (remercier, reprendre un détail de l'avis), ce qui reste humain (avis négatif sérieux), la cadence qui reste naturelle ; dernière slide vers ezioseo.com/help/review-replies
+
+## Issus des articles du blog (SEO S53, 28/12) — carrousels relais
+- Trouver les mots-clés locaux que tapent vos clients : métier + ville, métier + quartier, « près de moi », la ville voisine ; un type de requête par slide avec un exemple, puis comment vérifier où l'on se classe sur chacun ; dernière slide vers ezioseo.com/docs/local-seo
+- Gérer plusieurs fiches Google (réseau, franchise, agence) : une fiche par adresse, ce qui se mutualise (ton, réponses aux avis, posts), ce qui reste local (horaires, photos, catégories), comment comparer les établissements entre eux ; dernière slide vers ezioseo.com/pricing
+- Combien de temps pour monter sur Google Maps : ce qui agit vite (catégorie, horaires, infos corrigées), ce qui demande des semaines (avis, posts réguliers, pages du site), pourquoi mesurer une fois par semaine suffit ; dernière slide vers ezioseo.com/help/reading-the-grid
